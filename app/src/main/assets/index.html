@@ -12,9 +12,45 @@ body[data-theme="winter"]{--bg:#eaf4ff;--paper:#fbfdff;--ink:#29445f;--muted:#71
 .shop-card{background:var(--paper);border:1px solid var(--line);border-radius:21px;padding:16px;box-shadow:var(--shadow)}.shop-balance{font-size:13px;color:var(--muted);margin:4px 0 13px}.skin-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.skin{border:1px solid var(--line);border-radius:17px;padding:12px;background:rgba(255,255,255,.7)}.skin-art{height:88px;border-radius:13px;display:grid;place-items:center;font-size:42px;margin-bottom:9px}.skin h3{font-size:14px;margin:0 0 5px}.skin p{font-size:11px;color:var(--muted);line-height:1.5;min-height:32px;margin:0 0 9px}.skin button{width:100%;border:0;border-radius:11px;padding:9px 5px;background:var(--orange);color:white;font-weight:700;font-size:12px}.skin button:disabled{background:#a7b69f;opacity:1}.shop-note{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.6}.merge-overlay{position:fixed;inset:0;background:#382c2877;display:none;place-items:center;z-index:40;padding:22px}.merge-overlay.show{display:grid}.merge-panel{width:min(340px,100%);background:#fffaf1;border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 70px #0003;animation:celebratePop .5s cubic-bezier(.2,1.5,.4,1)}.merge-bowl{font-size:78px;animation:mergeFloat 1.2s ease-in-out infinite}.merge-rice{font-size:28px;letter-spacing:7px;animation:riceFly 1.1s ease-in-out infinite}.merge-panel h2{font-size:21px;margin:12px 0 5px}.merge-panel p{font-size:13px;color:#92745c}.merge-panel button{border:0;background:#e99a55;color:white;border-radius:13px;padding:11px 24px;font-weight:700}@keyframes mergeFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-13px) scale(1.08)}}@keyframes riceFly{0%{transform:translateY(10px);opacity:.3}50%{transform:translateY(-8px);opacity:1}100%{transform:translateY(0);opacity:.4}}
 
 .vocab-wrap{background:var(--paper);border:1px solid var(--line);border-radius:21px;padding:15px;box-shadow:var(--shadow)}.vocab-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.vocab-count{font-size:12px;color:var(--muted)}.vocab-progress{height:7px;background:#f1e8dc;border-radius:20px;overflow:hidden;margin-bottom:13px}.vocab-progress>i{display:block;height:100%;background:var(--green);border-radius:20px;width:0;transition:width .2s}.word-card{border:1px solid var(--line);background:linear-gradient(145deg,#fffaf2,#fff1df);border-radius:19px;padding:22px 15px;text-align:center;min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center}.word-unit{font-size:10px;color:#a17c5b;background:#fff;border-radius:20px;padding:5px 10px;margin-bottom:12px}.word-en{font-size:34px;font-weight:850;letter-spacing:.4px;color:#61452f}.word-ipa{font-size:16px;color:#9c8068;margin-top:4px}.word-cn{font-size:19px;font-weight:750;margin-top:11px}.word-example{font-size:12px;color:#92745c;margin-top:9px;line-height:1.6}.vocab-actions{display:flex;gap:8px;margin-top:12px}.vocab-actions button{flex:1;border:0;border-radius:12px;padding:11px 5px;font-size:12px;font-weight:750}.vocab-speak{background:var(--orange);color:white}.vocab-prev,.vocab-next{background:#f5eee5;color:#7c654f}.vocab-mark{display:flex;gap:8px;margin-top:9px}.vocab-mark button{flex:1;border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px;font-size:12px;color:var(--ink)}.vocab-mark button.active{background:#e9f1e5;border-color:#c9d9c1;color:#52734b}.vocab-note{font-size:10px;color:var(--muted);line-height:1.6;margin:10px 2px 0}
+
+/* 5.0 双页面导航 */
+.main-nav{display:flex;gap:9px;position:sticky;top:0;z-index:10;background:var(--bg);padding:9px 0 12px;margin:0 0 4px}
+.main-nav button{flex:1;border:1px solid var(--line);border-radius:15px;padding:12px 8px;background:var(--paper);color:var(--muted);font-weight:800;font-size:14px;box-shadow:var(--shadow)}
+.main-nav button.active{background:var(--orange);border-color:var(--orange);color:#fff}
+.page-panel{display:none;animation:pageIn .22s ease}
+.page-panel.active{display:block}
+@keyframes pageIn{from{opacity:.65;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+.page-tip{text-align:center;font-size:10px;color:var(--muted);margin:4px 0 10px}
+.water-card{background:linear-gradient(145deg,#eaf6ff,#f7fcff);border:1px solid #d8ebf8;border-radius:21px;padding:17px;box-shadow:var(--shadow);color:#315b78}
+.water-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.water-head h2{font-size:17px;margin:0;color:#315b78}
+.water-sub{font-size:11px;color:#6f91a8;margin-top:5px}
+.water-count{font-size:27px;font-weight:850;text-align:center;color:#328bc1;margin:14px 0 8px}
+.water-cups{display:flex;justify-content:center;gap:17px;margin:10px 0 15px}
+.water-cup{border:0;background:transparent;padding:4px;display:flex;flex-direction:column;align-items:center;gap:4px;color:#7b9bb0;font-size:11px}
+.water-cup .glass{font-size:39px;filter:grayscale(1);opacity:.48;transition:.2s}
+.water-cup.filled .glass{filter:none;opacity:1;transform:translateY(-2px)}
+.water-controls{display:flex;justify-content:center;align-items:center;gap:15px}
+.water-controls button{width:42px;height:42px;border:0;border-radius:14px;background:#328bc1;color:white;font-size:22px;font-weight:800}
+.water-controls button:disabled{opacity:.35}
+.water-controls strong{font-size:19px;min-width:58px;text-align:center}
+.water-note{text-align:center;color:#6f91a8;font-size:10px;margin-top:9px}
+.water-month{margin-top:15px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:15px;box-shadow:var(--shadow)}
+.water-month-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.water-month-head strong{font-size:14px}
+.water-month-head button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:5px 11px;color:var(--ink)}
+.water-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.water-stat{background:var(--orange2);border-radius:13px;padding:11px}
+.water-stat span{display:block;font-size:10px;color:var(--muted)}
+.water-stat b{display:block;font-size:21px;color:var(--ink);margin-top:3px}
+.water-days{margin-top:12px;max-height:245px;overflow:auto;border-top:1px solid var(--line);padding-top:7px}
+.water-day{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted)}
+.water-day b{color:var(--ink)}
+@media(min-width:600px){.main-nav{top:0}}
+
 </style></head>
 <body><main class="wrap">
-<header class="top"><div><div class="brand">🌾 米粒的日常</div><div class="sub">每天进步一点点，收获满满小幸福</div></div><div class="date" id="date"></div></header>
+<header class="top"><div><div class="brand">🌾 米粒的日常</div><div class="sub">每天进步一点点，收获满满小幸福</div></div><div class="date" id="date"></div></header><nav class="main-nav" aria-label="主页面切换"><button id="navCheckin" class="active" type="button">☀️ 每日打卡</button><button id="navMore" type="button">🧺 更多功能</button></nav><div class="page-tip">点击上方切换页面，也可以左右滑动切换</div>
 <section class="hero"><small>今日份的小目标</small><h1>今天也要加油呀！</h1><p>完成每日任务，收集香香的米粒。攒满 10 颗，就能合成一碗甜甜的汤圆。</p><div class="stats"><div class="stat"><strong id="rice">0</strong><span>🌾 当前米粒</span></div><div class="stat"><strong id="bowls">0</strong><span>🍡 已合成汤圆</span></div></div></section>
 <section class="section"><div class="section-head"><h2>☀️ 每日打卡</h2><span class="hint">每完成一项，获得 1 颗米粒</span></div><div class="date-tools" id="dateTools"><button class="date-chip active" data-offset="0">今天</button><button class="date-chip" data-offset="-1">昨天</button><button class="date-chip" data-offset="-2">前天</button><span class="hint" id="editHint" style="align-self:center">可补最近两天的打卡</span></div><div class="tasks" id="tasks">
 <div class="task" data-task="homework"><button class="check" aria-label="完成家庭作业"></button><div><div class="task-name">📚 家庭作业</div><div class="task-desc">认真完成今天的学习任务</div></div><div class="reward">+1 米粒</div></div>
@@ -24,11 +60,40 @@ body[data-theme="winter"]{--bg:#eaf4ff;--paper:#fbfdff;--ink:#29445f;--muted:#71
 <section class="section"><div class="section-head"><h2>💃 舞蹈练习</h2><span class="hint">每次练习 +1 米粒 · 每周目标 2 次</span></div><div class="dance"><div class="dance-row"><div><div class="dance-title">本周舞蹈打卡 · 每次奖励 1 颗米粒</div><div class="dance-sub" id="weekrange">新的一周，继续闪闪发光</div></div><div class="dance-count"><span id="danceCount">0</span><small style="font-size:12px;color:#87917e"> / 2 次</small></div></div><div class="progress"><div class="bar" id="danceBar"></div></div><div class="dance-actions"><button class="add" id="danceAdd">＋ 记录一次练习</button><button class="undo" id="danceUndo">撤销一次</button><span class="hint" id="danceStatus"></span></div></div></section>
 <section class="section"><div class="section-head"><h2>📚 英语单词卡片</h2><span class="hint">人教版 PEP · 三年级下册</span></div><div class="vocab-wrap"><div class="vocab-top"><strong>🌟 每天认识 5 个单词</strong><span class="vocab-count" id="vocabCount">今日 1 / 5</span></div><div class="vocab-progress"><i id="vocabProgress"></i></div><div class="word-card"><div class="word-unit" id="wordUnit">Unit 1 · Welcome back to school</div><div class="word-en" id="wordEn">China</div><div class="word-ipa" id="wordIpa">/ˈtʃaɪ.nə/</div><div class="word-cn" id="wordCn">中国</div><div class="word-example" id="wordExample">I'm from China. · 我来自中国。</div></div><div class="vocab-actions"><button class="vocab-prev" id="wordPrev">上一个</button><button class="vocab-speak" id="wordSpeak">🔊 听单词</button><button class="vocab-next" id="wordNext">下一个</button></div><div class="vocab-mark"><button id="wordKnown">✓ 我认识</button><button id="wordReview">↻ 再复习</button></div><div class="vocab-note" id="vocabNote">点击喇叭可播放离线美式英语女声。每天把 5 个单词都标记为“我认识”或“再复习”，即可获得 1 颗米粒（每天一次）。</div></div></section><section class="section"><div class="section-head"><h2>🍡 我的汤圆碗</h2><span class="hint">10 颗米粒 = 1 碗汤圆</span></div><div class="bowl-card"><div class="bowl-row"><div class="bowl-icon">🍡</div><div class="bowl-text"><strong id="bowlTitle">再收集 10 颗米粒吧！</strong><p id="bowlDesc">每一次认真完成任务，都离汤圆更近一步。</p></div></div><div class="rice-track"><div class="rice-fill" id="riceFill"></div></div><div class="rice-caption"><span id="progressText">0 / 10 颗米粒</span><span>下一碗汤圆</span></div></div></section>
 <section class="section"><div class="section-head"><h2>🛍️ 汤圆兑换商店</h2><span class="hint">3 碗汤圆兑换一套皮肤</span></div><div class="shop-card"><div class="shop-balance" id="shopBalance">可用汤圆：0 碗</div><div class="skin-grid"><div class="skin"><div class="skin-art" style="background:linear-gradient(135deg,#d8edff,#f5fbff)">☃️❄️🍡</div><h3>❄️ 冬日暖暖</h3><p>冰雪蓝、飘雪与围巾汤圆</p><button id="winterBtn">3 碗汤圆兑换</button></div><div class="skin"><div class="skin-art" style="background:linear-gradient(135deg,#ffcfb8,#ffe8a8)">🏮🧧🍡</div><h3>🏮 春节喜乐</h3><p>中国红、灯笼与新春烟花</p><button id="springBtn">3 碗汤圆兑换</button></div></div><div class="shop-note">每套皮肤只需兑换一次，永久拥有。拥有后可随时免费切换；默认暖暖主题始终免费。</div></div></section>
-<section class="section"><div class="section-head"><h2>🗓️ 打卡日历</h2><span class="hint">点选日期查看记录</span></div><div class="calendar"><div class="cal-head"><button class="cal-nav" id="calPrev" aria-label="上个月">‹</button><strong id="calMonth"></strong><button class="cal-nav" id="calNext" aria-label="下个月">›</button></div><div class="cal-grid" id="calGrid"></div><div class="cal-detail" id="calDetail">绿色小点代表当天完成过任务。</div></div></section><section class="section"><div class="section-head"><h2>🌷 今日小结</h2><span class="hint">只记录在这台设备上</span></div><div class="history" id="summary">今天还没有完成任务哦。选一个小目标开始吧！</div><button class="share-btn" id="shareBtn">🎀 生成今日打卡图片并分享</button></section>
-<div class="foot">米粒的日常 4.3 · 每一份坚持都值得奖励 ✨</div></main><div class="toast" id="toast"></div><div id="celebrate" role="dialog" aria-modal="true" aria-label="今日任务全部完成"><div class="panel"><div class="big">🎉🍡</div><h2>今天的三项任务完成啦！</h2><p>米粒今天认真又努力！<br>收获 3 颗米粒，给自己一个大大的拥抱吧！</p><button id="celebrateClose">太棒啦！</button></div></div>
+<section class="section" id="waterSection"><div class="section-head"><h2>💧 喝水记录</h2><span class="hint">生活记录 · 不参与打卡奖励</span></div>
+<div class="water-card"><div class="water-head"><div><h2>今天喝了几杯水？</h2><div class="water-sub">每天最多记录 3 杯，不需要打卡</div></div><span style="font-size:30px">💧</span></div>
+<div class="water-count" id="waterCount">0 / 3 杯</div><div class="water-cups" id="waterCups"><button class="water-cup" data-cup="1"><span class="glass">🥛</span><span>第1杯</span></button><button class="water-cup" data-cup="2"><span class="glass">🥛</span><span>第2杯</span></button><button class="water-cup" data-cup="3"><span class="glass">🥛</span><span>第3杯</span></button></div>
+<div class="water-controls"><button id="waterMinus" type="button" aria-label="减少一杯">−</button><strong id="waterValue">0 杯</strong><button id="waterPlus" type="button" aria-label="增加一杯">＋</button></div><div class="water-note">只保存喝水数量，不会获得或扣除米粒。</div></div>
+<div class="water-month"><div class="water-month-head"><button id="waterMonthPrev" type="button">‹</button><strong id="waterMonthTitle">月度喝水汇总</strong><button id="waterMonthNext" type="button">›</button></div><div class="water-stats"><div class="water-stat"><span>本月累计</span><b id="waterTotal">0 杯</b></div><div class="water-stat"><span>每日平均</span><b id="waterAverage">0 杯</b></div><div class="water-stat"><span>记录天数</span><b id="waterDays">0 天</b></div><div class="water-stat"><span>喝满3杯</span><b id="waterFullDays">0 天</b></div></div><div class="water-days" id="waterDayList"></div></div></section><section class="section"><div class="section-head"><h2>🗓️ 打卡日历</h2><span class="hint">点选日期查看记录</span></div><div class="calendar"><div class="cal-head"><button class="cal-nav" id="calPrev" aria-label="上个月">‹</button><strong id="calMonth"></strong><button class="cal-nav" id="calNext" aria-label="下个月">›</button></div><div class="cal-grid" id="calGrid"></div><div class="cal-detail" id="calDetail">绿色小点代表当天完成过任务。</div></div></section><section class="section"><div class="section-head"><h2>🌷 今日小结</h2><span class="hint">只记录在这台设备上</span></div><div class="history" id="summary">今天还没有完成任务哦。选一个小目标开始吧！</div><button class="share-btn" id="shareBtn">🎀 生成今日打卡图片并分享</button></section>
+<div class="foot">米粒的日常 5.0 · 每一份坚持都值得奖励 ✨</div></main><div class="toast" id="toast"></div><div id="celebrate" role="dialog" aria-modal="true" aria-label="今日任务全部完成"><div class="panel"><div class="big">🎉🍡</div><h2>今天的三项任务完成啦！</h2><p>米粒今天认真又努力！<br>收获 3 颗米粒，给自己一个大大的拥抱吧！</p><button id="celebrateClose">太棒啦！</button></div></div>
 <div class="merge-overlay" id="mergeOverlay"><div class="merge-panel"><div class="merge-rice">🌾 🌾 🌾</div><div class="merge-bowl">🍡</div><h2>汤圆合成成功！</h2><p>10颗米粒汇聚成一碗甜甜的汤圆</p><button id="mergeClose">收下汤圆</button></div></div>
 <script>
-const KEY='mili_daily_v1';let state={days:{},dance:{},spentBowls:0,ownedSkins:[],theme:'default'};try{state=JSON.parse(localStorage.getItem(KEY))||state}catch(e){};state.days=state.days||{};state.dance=state.dance||{};state.vocabRewards=state.vocabRewards||{};state.spentBowls=Number(state.spentBowls)||0;state.ownedSkins=Array.isArray(state.ownedSkins)?state.ownedSkins:[];state.theme=state.theme||'default';
+const KEY='mili_daily_v1';let state={days:{},dance:{},spentBowls:0,ownedSkins:[],theme:'default'};try{state=JSON.parse(localStorage.getItem(KEY))||state}catch(e){};state.days=state.days||{};state.dance=state.dance||{};state.vocabRewards=state.vocabRewards||{};state.spentBowls=Number(state.spentBowls)||0;state.ownedSkins=Array.isArray(state.ownedSkins)?state.ownedSkins:[];
+state.theme=state.theme||'default';state.water=state.water||{};
+/* 5.0：将现有功能分为打卡页和更多功能页，原有业务逻辑与数据键保持不变 */
+(function setupPages(){
+ const main=document.querySelector('main.wrap');
+ const nav=document.querySelector('.main-nav');
+ const checkin=document.createElement('div');checkin.id='checkinPage';checkin.className='page-panel active';
+ const more=document.createElement('div');more.id='morePage';more.className='page-panel';
+ const sections=[...main.querySelectorAll(':scope > .section')];
+ sections.forEach(sec=>{
+   const heading=sec.querySelector('.section-head h2')?.textContent||'';
+   if(heading.includes('汤圆兑换商店')||heading.includes('打卡日历')||heading.includes('今日小结')||heading.includes('喝水记录')) more.appendChild(sec);
+   else checkin.appendChild(sec);
+ });
+ const hero=main.querySelector(':scope > .hero');if(hero)checkin.insertBefore(hero,checkin.firstChild);
+ main.insertBefore(checkin,nav.nextSibling);main.insertBefore(more,checkin.nextSibling);
+ const pageTip=main.querySelector(':scope > .page-tip');if(pageTip)main.insertBefore(pageTip,checkin);
+ const foot=main.querySelector(':scope > .foot');if(foot)more.appendChild(foot);
+ const b1=document.getElementById('navCheckin'),b2=document.getElementById('navMore');
+ function show(which){const isMore=which==='more';checkin.classList.toggle('active',!isMore);more.classList.toggle('active',isMore);b1.classList.toggle('active',!isMore);b2.classList.toggle('active',isMore);window.__miliPage=isMore?'more':'checkin';}
+ b1.addEventListener('click',()=>show('checkin'));b2.addEventListener('click',()=>show('more'));
+ let sx=0,sy=0;
+ main.addEventListener('touchstart',e=>{if(e.touches.length===1){sx=e.touches[0].clientX;sy=e.touches[0].clientY}},{passive:true});
+ main.addEventListener('touchend',e=>{if(!sx)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>75&&Math.abs(dx)>Math.abs(dy)*1.25){show(dx<0?'more':'checkin')}sx=0;sy=0},{passive:true});
+})();
+
 const tasks=['homework','cream','reading'];const names={homework:'家庭作业',cream:'涂面霜',reading:'阅读书本'};
 const pad=n=>String(n).padStart(2,'0');const dateKey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;const today=dateKey(new Date());
 function weekStart(d){let x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-(x.getDay()+6)%7);return x}const monday=weekStart(new Date());const weekKey=dateKey(monday);const weekEnd=new Date(monday);weekEnd.setDate(monday.getDate()+6);
@@ -64,4 +129,43 @@ let wordAudio=null;function speakWord(){const w=vocab[todayVocab()[vocabIndex]];
 document.getElementById('wordPrev').addEventListener('click',()=>{vocabIndex=(vocabIndex+4)%5;renderVocab()});document.getElementById('wordNext').addEventListener('click',()=>{vocabIndex=(vocabIndex+1)%5;renderVocab()});document.getElementById('wordSpeak').addEventListener('click',speakWord);document.querySelector('.word-card').addEventListener('click',speakWord);function markWord(status){const i=todayVocab()[vocabIndex];vocabMarks[vocabKey(i)]=status;localStorage.setItem(vocabMarksKey,JSON.stringify(vocabMarks));renderVocab();const finished=todayVocab().every(id=>!!vocabMarks[vocabKey(id)]);if(finished&&!state.vocabRewards[today]){const before=Math.floor(allGrains()/10);state.vocabRewards[today]=true;const after=Math.floor(allGrains()/10);save();if(after>before){document.querySelector('.bowl-icon').classList.add('animate');toast('太棒啦！学完5个单词，奖励1颗米粒，还合成了一碗汤圆！🍡');showMergeAnimation()}else{toast('太棒啦！今天5个单词学完了，奖励1颗米粒！🌾');playTone('complete')}}else{toast(status==='known'?'太棒啦！这个单词认识了 🌟':'已加入复习，再听几遍吧！')}}document.getElementById('wordKnown').addEventListener('click',()=>markWord('known'));document.getElementById('wordReview').addEventListener('click',()=>markWord('review'));renderVocab();
 
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+// 喝水记录：独立于打卡/奖励系统，按日期保存，每天0-3杯。
+let waterMonth=new Date(new Date().getFullYear(),new Date().getMonth(),1);
+function waterCountFor(k){return Math.max(0,Math.min(3,Number(state.water[k])||0))}
+function renderWater(){
+ const n=waterCountFor(today);
+ const count=document.getElementById('waterCount');if(!count)return;
+ count.textContent=`${n} / 3 杯`;document.getElementById('waterValue').textContent=`${n} 杯`;
+ document.querySelectorAll('.water-cup').forEach(b=>b.classList.toggle('filled',Number(b.dataset.cup)<=n));
+ document.getElementById('waterMinus').disabled=n<=0;document.getElementById('waterPlus').disabled=n>=3;
+ const y=waterMonth.getFullYear(),m=waterMonth.getMonth(),keyPrefix=`${y}-${pad(m+1)}-`;
+ document.getElementById('waterMonthTitle').textContent=`${y}年${m+1}月喝水汇总`;
+ const entries=Object.entries(state.water).filter(([k,v])=>k.startsWith(keyPrefix)&&Number(v)>0).sort((a,b)=>a[0].localeCompare(b[0]));
+ const total=entries.reduce((s,[,v])=>s+waterCountForFrom(v),0);
+ const days=entries.length,full=entries.filter(([,v])=>Number(v)>=3).length;
+ document.getElementById('waterTotal').textContent=`${total} 杯`;
+ document.getElementById('waterAverage').textContent=`${days?(total/days).toFixed(1):'0'} 杯`;
+ document.getElementById('waterDays').textContent=`${days} 天`;
+ document.getElementById('waterFullDays').textContent=`${full} 天`;
+ const list=document.getElementById('waterDayList');
+ if(!entries.length){list.innerHTML='<div class="water-day"><span>本月还没有喝水记录</span><b>—</b></div>'}
+ else list.innerHTML=entries.map(([k,v])=>`<div class="water-day"><span>${k}</span><b>${waterCountForFrom(v)} 杯</b></div>`).join('');
+}
+function waterCountForFrom(v){return Math.max(0,Math.min(3,Number(v)||0))}
+function setWater(n){
+ n=Math.max(0,Math.min(3,Number(n)||0));if(n===0)delete state.water[today];else state.water[today]=n;localStorage.setItem(KEY,JSON.stringify(state));renderWater();
+}
+function changeWater(delta){
+ const n=Math.max(0,Math.min(3,waterCountFor(today)+delta));
+ if(n===0)delete state.water[today];else state.water[today]=n;
+ localStorage.setItem(KEY,JSON.stringify(state));renderWater();
+}
+document.getElementById('waterMinus').addEventListener('click',()=>changeWater(-1));
+document.getElementById('waterPlus').addEventListener('click',()=>changeWater(1));
+document.querySelectorAll('.water-cup').forEach(b=>b.addEventListener('click',()=>{const n=Number(b.dataset.cup);const old=waterCountFor(today);setWater(n)}));
+document.getElementById('waterMonthPrev').addEventListener('click',()=>{waterMonth.setMonth(waterMonth.getMonth()-1);renderWater()});
+document.getElementById('waterMonthNext').addEventListener('click',()=>{const next=new Date(waterMonth.getFullYear(),waterMonth.getMonth()+1,1),now=new Date();if(next>new Date(now.getFullYear(),now.getMonth(),1))return;waterMonth=next;renderWater()});
+renderWater();
+
 </script></body></html>
