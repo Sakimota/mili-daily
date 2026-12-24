@@ -11,6 +11,8 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.speech.tts.TextToSpeech;
+import java.util.Locale;
 import android.view.View;
 import android.widget.Toast;
 
@@ -21,6 +23,8 @@ import java.io.FileOutputStream;
 
 public class MainActivity extends Activity {
     private WebView web;
+    private TextToSpeech tts;
+    private boolean ttsReady = false;
 
     @Override public void onCreate(Bundle b) {
         super.onCreate(b);
@@ -32,10 +36,34 @@ public class MainActivity extends Activity {
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(true);
         web.addJavascriptInterface(new AndroidShare(), "AndroidShare");
+        web.addJavascriptInterface(new AndroidBridge(), "AndroidBridge");
+        tts = new TextToSpeech(this, status -> {
+            if (status == TextToSpeech.SUCCESS) {
+                int result = tts.setLanguage(Locale.US);
+                tts.setSpeechRate(0.82f);
+                ttsReady = result != TextToSpeech.LANG_MISSING_DATA && result != TextToSpeech.LANG_NOT_SUPPORTED;
+            }
+        });
         web.setWebViewClient(new WebViewClient());
         web.setWebChromeClient(new WebChromeClient());
         web.loadUrl("file:///android_asset/index.html");
         setContentView(web);
+    }
+
+    private class AndroidBridge {
+        @JavascriptInterface public void speakEnglish(String word) {
+            runOnUiThread(() -> {
+                if (ttsReady && tts != null) {
+                    tts.stop();
+                    tts.speak(word, TextToSpeech.QUEUE_FLUSH, null, "mili-word");
+                } else {
+                    Toast.makeText(MainActivity.this, "请先在手机设置中安装英语语音数据", Toast.LENGTH_LONG).show();
+                }
+            });
+        }
+        @JavascriptInterface public void stopSpeaking() {
+            runOnUiThread(() -> { if (tts != null) tts.stop(); });
+        }
     }
 
     private class AndroidShare {
@@ -66,6 +94,7 @@ public class MainActivity extends Activity {
     }
     @Override protected void onDestroy() {
         if (web != null) web.destroy();
+        if (tts != null) { tts.stop(); tts.shutdown(); }
         super.onDestroy();
     }
 }
