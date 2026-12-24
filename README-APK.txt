@@ -1,13 +1,12 @@
-米粒的日常 Android 项目
+米粒的日常 3.0
 
-已加入：月历查看每日记录、完成任务动画、合成汤圆动画；每日三项任务各奖励一颗米粒；舞蹈每周目标2次；每10颗米粒合成一碗汤圆。数据保存在手机本地。
+本版本新增：
+1. 支持补录今天、昨天、前天的三项日常任务和舞蹈练习；更早日期仅可查看。
+2. 当所选日期的家庭作业、涂面霜、阅读书本三项全部完成后，显示分享按钮。
+3. 生成带日期、三项完成状态和米粒奖励的 PNG 打卡图片，并调用 Android 系统分享菜单，可选择微信等已安装应用。
+4. 保留原有本地打卡数据结构和 2.0 汤圆图标、音效、奖励规则。
 
-云端构建 APK：
-1. 将本文件夹内的全部内容上传到新建 GitHub 仓库的根目录。
-2. 在 GitHub 仓库 Actions 中启用工作流。
-3. 运行 “Build Android APK”。
-4. 完成后在该次运行页面的 Artifacts 下载 mili-daily-apk，解压得到 app-debug.apk。
-5. 将 APK 传到 Android 手机安装；首次安装可能需允许“安装未知应用”。
+编译：GitHub Actions -> Build Android APK -> Run workflow。
+下载 Artifacts 中的 mili-daily-apk。
 
-也可用 Android Studio 打开本项目，执行 Build > Build APK(s)。
-说明：当前运行环境没有 Android SDK/Gradle，不能直接编译出 APK。提供的是可构建的 Android Studio 项目与 GitHub Actions 自动构建配置。生成的是个人测试用 debug APK；正式上架需另行配置签名。
+注意：应用数据保存在本机 WebView 本地存储中。建议更新 APK 前不要清除应用数据或卸载旧版，以保留旧打卡记录。
