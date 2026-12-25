@@ -1,0 +1,2 @@
+English pronunciation audio
+All MP3 clips were pre-rendered for this project with the Flite SLT US English female synthetic voice (Carnegie Mellon University / CMU Flite), with adjusted playback pacing and gentle level processing. No Flite engine is included; the Android app only plays MP3 files. The audio-manifest.json file lists the per-book counts and audio resource mapping.
