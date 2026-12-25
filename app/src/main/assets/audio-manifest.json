@@ -1,0 +1,1820 @@
+{
+  "voice": "Flite SLT (US English, female), pre-rendered MP3",
+  "pace": 0.9,
+  "book_counts": {
+    "1-1": 52,
+    "1-2": 45,
+    "2-1": 54,
+    "2-2": 55,
+    "3-1": 99,
+    "3-2": 100
+  },
+  "entries": {
+    "book": {
+      "word": "book",
+      "file": "audio/book.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "ruler": {
+      "word": "ruler",
+      "file": "audio/ruler.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "pencil": {
+      "word": "pencil",
+      "file": "audio/pencil.mp3",
+      "duration_seconds": 1.488,
+      "bytes": 12140
+    },
+    "schoolbag": {
+      "word": "schoolbag",
+      "file": "audio/schoolbag.mp3",
+      "duration_seconds": 1.56,
+      "bytes": 12716
+    },
+    "teacher": {
+      "word": "teacher",
+      "file": "audio/teacher.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "i": {
+      "word": "I",
+      "file": "audio/i.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "have": {
+      "word": "have",
+      "file": "audio/have.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "a_an": {
+      "word": "a/an",
+      "file": "audio/a_an.mp3",
+      "duration_seconds": 1.536,
+      "bytes": 12524
+    },
+    "face": {
+      "word": "face",
+      "file": "audio/face.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "ear": {
+      "word": "ear",
+      "file": "audio/ear.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "eye": {
+      "word": "eye",
+      "file": "audio/eye.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "nose": {
+      "word": "nose",
+      "file": "audio/nose.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "mouth": {
+      "word": "mouth",
+      "file": "audio/mouth.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "this": {
+      "word": "this",
+      "file": "audio/this.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "is": {
+      "word": "is",
+      "file": "audio/is.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "my": {
+      "word": "my",
+      "file": "audio/my.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "dog": {
+      "word": "dog",
+      "file": "audio/dog.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "bird": {
+      "word": "bird",
+      "file": "audio/bird.mp3",
+      "duration_seconds": 0.96,
+      "bytes": 7916
+    },
+    "tiger": {
+      "word": "tiger",
+      "file": "audio/tiger.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "monkey": {
+      "word": "monkey",
+      "file": "audio/monkey.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "cat": {
+      "word": "cat",
+      "file": "audio/cat.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "what": {
+      "word": "what",
+      "file": "audio/what.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "it": {
+      "word": "it",
+      "file": "audio/it.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "one": {
+      "word": "one",
+      "file": "audio/one.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "two": {
+      "word": "two",
+      "file": "audio/two.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "three": {
+      "word": "three",
+      "file": "audio/three.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "four": {
+      "word": "four",
+      "file": "audio/four.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "five": {
+      "word": "five",
+      "file": "audio/five.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "six": {
+      "word": "six",
+      "file": "audio/six.mp3",
+      "duration_seconds": 0.96,
+      "bytes": 7916
+    },
+    "seven": {
+      "word": "seven",
+      "file": "audio/seven.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "eight": {
+      "word": "eight",
+      "file": "audio/eight.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "nine": {
+      "word": "nine",
+      "file": "audio/nine.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "ten": {
+      "word": "ten",
+      "file": "audio/ten.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "how": {
+      "word": "how",
+      "file": "audio/how.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "many": {
+      "word": "many",
+      "file": "audio/many.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "are": {
+      "word": "are",
+      "file": "audio/are.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "there": {
+      "word": "there",
+      "file": "audio/there.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "black": {
+      "word": "black",
+      "file": "audio/black.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "yellow": {
+      "word": "yellow",
+      "file": "audio/yellow.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "blue": {
+      "word": "blue",
+      "file": "audio/blue.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "red": {
+      "word": "red",
+      "file": "audio/red.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "green": {
+      "word": "green",
+      "file": "audio/green.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "colour": {
+      "word": "colour",
+      "file": "audio/colour.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "apple": {
+      "word": "apple",
+      "file": "audio/apple.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "pear": {
+      "word": "pear",
+      "file": "audio/pear.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "banana": {
+      "word": "banana",
+      "file": "audio/banana.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "orange": {
+      "word": "orange",
+      "file": "audio/orange.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "do": {
+      "word": "do",
+      "file": "audio/do.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "you": {
+      "word": "you",
+      "file": "audio/you.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "like": {
+      "word": "like",
+      "file": "audio/like.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "yes": {
+      "word": "yes",
+      "file": "audio/yes.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "no": {
+      "word": "no",
+      "file": "audio/no.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "chair": {
+      "word": "chair",
+      "file": "audio/chair.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "desk": {
+      "word": "desk",
+      "file": "audio/desk.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "blackboard": {
+      "word": "blackboard",
+      "file": "audio/blackboard.mp3",
+      "duration_seconds": 1.608,
+      "bytes": 13100
+    },
+    "on": {
+      "word": "on",
+      "file": "audio/on.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "under": {
+      "word": "under",
+      "file": "audio/under.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "in": {
+      "word": "in",
+      "file": "audio/in.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "where": {
+      "word": "where",
+      "file": "audio/where.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "the": {
+      "word": "the",
+      "file": "audio/the.mp3",
+      "duration_seconds": 0.84,
+      "bytes": 6956
+    },
+    "light": {
+      "word": "light",
+      "file": "audio/light.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "bed": {
+      "word": "bed",
+      "file": "audio/bed.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "door": {
+      "word": "door",
+      "file": "audio/door.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "box": {
+      "word": "box",
+      "file": "audio/box.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "near": {
+      "word": "near",
+      "file": "audio/near.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "behind": {
+      "word": "behind",
+      "file": "audio/behind.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "plane": {
+      "word": "plane",
+      "file": "audio/plane.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "ball": {
+      "word": "ball",
+      "file": "audio/ball.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "doll": {
+      "word": "doll",
+      "file": "audio/doll.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "train": {
+      "word": "train",
+      "file": "audio/train.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "car": {
+      "word": "car",
+      "file": "audio/car.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "bear": {
+      "word": "bear",
+      "file": "audio/bear.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "can": {
+      "word": "can",
+      "file": "audio/can.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "sure": {
+      "word": "sure",
+      "file": "audio/sure.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "sorry": {
+      "word": "sorry",
+      "file": "audio/sorry.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "rice": {
+      "word": "rice",
+      "file": "audio/rice.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "noodles": {
+      "word": "noodles",
+      "file": "audio/noodles.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "vegetable": {
+      "word": "vegetable",
+      "file": "audio/vegetable.mp3",
+      "duration_seconds": 1.464,
+      "bytes": 11948
+    },
+    "fish": {
+      "word": "fish",
+      "file": "audio/fish.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "chicken": {
+      "word": "chicken",
+      "file": "audio/chicken.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "egg": {
+      "word": "egg",
+      "file": "audio/egg.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "hungry": {
+      "word": "hungry",
+      "file": "audio/hungry.mp3",
+      "duration_seconds": 1.416,
+      "bytes": 11564
+    },
+    "want": {
+      "word": "want",
+      "file": "audio/want.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "and": {
+      "word": "and",
+      "file": "audio/and.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "juice": {
+      "word": "juice",
+      "file": "audio/juice.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "tea": {
+      "word": "tea",
+      "file": "audio/tea.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "milk": {
+      "word": "milk",
+      "file": "audio/milk.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "water": {
+      "word": "water",
+      "file": "audio/water.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "thirsty": {
+      "word": "thirsty",
+      "file": "audio/thirsty.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "thanks": {
+      "word": "thanks",
+      "file": "audio/thanks.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "shirt": {
+      "word": "shirt",
+      "file": "audio/shirt.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "t_shirt": {
+      "word": "T-shirt",
+      "file": "audio/t_shirt.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "skirt": {
+      "word": "skirt",
+      "file": "audio/skirt.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "dress": {
+      "word": "dress",
+      "file": "audio/dress.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "socks": {
+      "word": "socks",
+      "file": "audio/socks.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "shorts": {
+      "word": "shorts",
+      "file": "audio/shorts.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "your": {
+      "word": "your",
+      "file": "audio/your.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "father": {
+      "word": "father",
+      "file": "audio/father.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "mother": {
+      "word": "mother",
+      "file": "audio/mother.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "brother": {
+      "word": "brother",
+      "file": "audio/brother.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "sister": {
+      "word": "sister",
+      "file": "audio/sister.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "grandmother": {
+      "word": "grandmother",
+      "file": "audio/grandmother.mp3",
+      "duration_seconds": 1.464,
+      "bytes": 11948
+    },
+    "grandfather": {
+      "word": "grandfather",
+      "file": "audio/grandfather.mp3",
+      "duration_seconds": 1.56,
+      "bytes": 12716
+    },
+    "who": {
+      "word": "who",
+      "file": "audio/who.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "he": {
+      "word": "he",
+      "file": "audio/he.mp3",
+      "duration_seconds": 0.96,
+      "bytes": 7916
+    },
+    "she": {
+      "word": "she",
+      "file": "audio/she.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "classmate": {
+      "word": "classmate",
+      "file": "audio/classmate.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "friend": {
+      "word": "friend",
+      "file": "audio/friend.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "woman": {
+      "word": "woman",
+      "file": "audio/woman.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "girl": {
+      "word": "girl",
+      "file": "audio/girl.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "man": {
+      "word": "man",
+      "file": "audio/man.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "boy": {
+      "word": "boy",
+      "file": "audio/boy.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "look": {
+      "word": "look",
+      "file": "audio/look.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "his": {
+      "word": "his",
+      "file": "audio/his.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "name": {
+      "word": "name",
+      "file": "audio/name.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "her": {
+      "word": "her",
+      "file": "audio/her.mp3",
+      "duration_seconds": 0.912,
+      "bytes": 7532
+    },
+    "or": {
+      "word": "or",
+      "file": "audio/or.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "big": {
+      "word": "big",
+      "file": "audio/big.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "tall": {
+      "word": "tall",
+      "file": "audio/tall.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "pretty": {
+      "word": "pretty",
+      "file": "audio/pretty.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "thin": {
+      "word": "thin",
+      "file": "audio/thin.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "short": {
+      "word": "short",
+      "file": "audio/short.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "handsome": {
+      "word": "handsome",
+      "file": "audio/handsome.mp3",
+      "duration_seconds": 1.488,
+      "bytes": 12140
+    },
+    "new": {
+      "word": "new",
+      "file": "audio/new.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "does": {
+      "word": "does",
+      "file": "audio/does.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "bookshop": {
+      "word": "bookshop",
+      "file": "audio/bookshop.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "zoo": {
+      "word": "zoo",
+      "file": "audio/zoo.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "school": {
+      "word": "school",
+      "file": "audio/school.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "supermarket": {
+      "word": "supermarket",
+      "file": "audio/supermarket.mp3",
+      "duration_seconds": 1.68,
+      "bytes": 13676
+    },
+    "park": {
+      "word": "park",
+      "file": "audio/park.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "hospital": {
+      "word": "hospital",
+      "file": "audio/hospital.mp3",
+      "duration_seconds": 1.536,
+      "bytes": 12524
+    },
+    "go": {
+      "word": "go",
+      "file": "audio/go.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "to": {
+      "word": "to",
+      "file": "audio/to.mp3",
+      "duration_seconds": 0.864,
+      "bytes": 7148
+    },
+    "grass": {
+      "word": "grass",
+      "file": "audio/grass.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "tree": {
+      "word": "tree",
+      "file": "audio/tree.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "flower": {
+      "word": "flower",
+      "file": "audio/flower.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "boat": {
+      "word": "boat",
+      "file": "audio/boat.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "lake": {
+      "word": "lake",
+      "file": "audio/lake.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "hill": {
+      "word": "hill",
+      "file": "audio/hill.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "christmas": {
+      "word": "Christmas",
+      "file": "audio/christmas.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "father_christmas": {
+      "word": "Father Christmas",
+      "file": "audio/father_christmas.mp3",
+      "duration_seconds": 1.752,
+      "bytes": 14252
+    },
+    "christmas_tree": {
+      "word": "Christmas tree",
+      "file": "audio/christmas_tree.mp3",
+      "duration_seconds": 1.872,
+      "bytes": 15212
+    },
+    "card": {
+      "word": "card",
+      "file": "audio/card.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "present": {
+      "word": "present",
+      "file": "audio/present.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "new_year": {
+      "word": "New Year",
+      "file": "audio/new_year.mp3",
+      "duration_seconds": 1.344,
+      "bytes": 10988
+    },
+    "merry": {
+      "word": "merry",
+      "file": "audio/merry.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "too": {
+      "word": "too",
+      "file": "audio/too.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "here": {
+      "word": "here",
+      "file": "audio/here.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "for": {
+      "word": "for",
+      "file": "audio/for.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "thank": {
+      "word": "thank",
+      "file": "audio/thank.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "happy": {
+      "word": "happy",
+      "file": "audio/happy.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "play_football": {
+      "word": "play football",
+      "file": "audio/play_football.mp3",
+      "duration_seconds": 1.68,
+      "bytes": 13676
+    },
+    "fly_a_kite": {
+      "word": "fly a kite",
+      "file": "audio/fly_a_kite.mp3",
+      "duration_seconds": 1.416,
+      "bytes": 11564
+    },
+    "ride_a_bike": {
+      "word": "ride a bike",
+      "file": "audio/ride_a_bike.mp3",
+      "duration_seconds": 1.488,
+      "bytes": 12140
+    },
+    "make_a_model_plane": {
+      "word": "make a model plane",
+      "file": "audio/make_a_model_plane.mp3",
+      "duration_seconds": 1.896,
+      "bytes": 15404
+    },
+    "swim": {
+      "word": "swim",
+      "file": "audio/swim.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "make_a_snowman": {
+      "word": "make a snowman",
+      "file": "audio/make_a_snowman.mp3",
+      "duration_seconds": 1.776,
+      "bytes": 14444
+    },
+    "can_t": {
+      "word": "can’t",
+      "file": "audio/can_t.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "rainy": {
+      "word": "rainy",
+      "file": "audio/rainy.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "cloudy": {
+      "word": "cloudy",
+      "file": "audio/cloudy.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "snowy": {
+      "word": "snowy",
+      "file": "audio/snowy.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "windy": {
+      "word": "windy",
+      "file": "audio/windy.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "sunny": {
+      "word": "sunny",
+      "file": "audio/sunny.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "umbrella": {
+      "word": "umbrella",
+      "file": "audio/umbrella.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "weather": {
+      "word": "weather",
+      "file": "audio/weather.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "wow": {
+      "word": "wow",
+      "file": "audio/wow.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "let_s": {
+      "word": "let’s",
+      "file": "audio/let_s.mp3",
+      "duration_seconds": 0.96,
+      "bytes": 7916
+    },
+    "spring": {
+      "word": "spring",
+      "file": "audio/spring.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "summer": {
+      "word": "summer",
+      "file": "audio/summer.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "autumn": {
+      "word": "autumn",
+      "file": "audio/autumn.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "winter": {
+      "word": "winter",
+      "file": "audio/winter.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "hot": {
+      "word": "hot",
+      "file": "audio/hot.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "warm": {
+      "word": "warm",
+      "file": "audio/warm.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "cool": {
+      "word": "cool",
+      "file": "audio/cool.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "cold": {
+      "word": "cold",
+      "file": "audio/cold.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "favourite": {
+      "word": "favourite",
+      "file": "audio/favourite.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "season": {
+      "word": "season",
+      "file": "audio/season.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "eleven": {
+      "word": "eleven",
+      "file": "audio/eleven.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "twelve": {
+      "word": "twelve",
+      "file": "audio/twelve.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "twenty": {
+      "word": "twenty",
+      "file": "audio/twenty.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "thirty": {
+      "word": "thirty",
+      "file": "audio/thirty.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "forty": {
+      "word": "forty",
+      "file": "audio/forty.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "fifty": {
+      "word": "fifty",
+      "file": "audio/fifty.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "thirteen": {
+      "word": "thirteen",
+      "file": "audio/thirteen.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "fourteen": {
+      "word": "fourteen",
+      "file": "audio/fourteen.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "fifteen": {
+      "word": "fifteen",
+      "file": "audio/fifteen.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "time": {
+      "word": "time",
+      "file": "audio/time.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "playtime": {
+      "word": "playtime",
+      "file": "audio/playtime.mp3",
+      "duration_seconds": 1.632,
+      "bytes": 13292
+    },
+    "get_up": {
+      "word": "get up",
+      "file": "audio/get_up.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "eat_breakfast": {
+      "word": "eat breakfast",
+      "file": "audio/eat_breakfast.mp3",
+      "duration_seconds": 1.656,
+      "bytes": 13484
+    },
+    "go_to_school": {
+      "word": "go to school",
+      "file": "audio/go_to_school.mp3",
+      "duration_seconds": 1.68,
+      "bytes": 13676
+    },
+    "eat_lunch": {
+      "word": "eat lunch",
+      "file": "audio/eat_lunch.mp3",
+      "duration_seconds": 1.584,
+      "bytes": 12908
+    },
+    "go_home": {
+      "word": "go home",
+      "file": "audio/go_home.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "eat_dinner": {
+      "word": "eat dinner",
+      "file": "audio/eat_dinner.mp3",
+      "duration_seconds": 1.344,
+      "bytes": 10988
+    },
+    "go_to_bed": {
+      "word": "go to bed",
+      "file": "audio/go_to_bed.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "when": {
+      "word": "when",
+      "file": "audio/when.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "every_day": {
+      "word": "every day",
+      "file": "audio/every_day.mp3",
+      "duration_seconds": 1.536,
+      "bytes": 12524
+    },
+    "at": {
+      "word": "at",
+      "file": "audio/at.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "sunday": {
+      "word": "Sunday",
+      "file": "audio/sunday.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "monday": {
+      "word": "Monday",
+      "file": "audio/monday.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "tuesday": {
+      "word": "Tuesday",
+      "file": "audio/tuesday.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "wednesday": {
+      "word": "Wednesday",
+      "file": "audio/wednesday.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "thursday": {
+      "word": "Thursday",
+      "file": "audio/thursday.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "friday": {
+      "word": "Friday",
+      "file": "audio/friday.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "saturday": {
+      "word": "Saturday",
+      "file": "audio/saturday.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "today": {
+      "word": "today",
+      "file": "audio/today.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "nice": {
+      "word": "nice",
+      "file": "audio/nice.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "hand": {
+      "word": "hand",
+      "file": "audio/hand.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "arm": {
+      "word": "arm",
+      "file": "audio/arm.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "share": {
+      "word": "share",
+      "file": "audio/share.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "smile": {
+      "word": "smile",
+      "file": "audio/smile.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "listen": {
+      "word": "listen",
+      "file": "audio/listen.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "help": {
+      "word": "help",
+      "file": "audio/help.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "say": {
+      "word": "say",
+      "file": "audio/say.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "goodbye": {
+      "word": "goodbye",
+      "file": "audio/goodbye.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "toy": {
+      "word": "toy",
+      "file": "audio/toy.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "good": {
+      "word": "good",
+      "file": "audio/good.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "mum": {
+      "word": "mum",
+      "file": "audio/mum.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "dad": {
+      "word": "dad",
+      "file": "audio/dad.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "grandma": {
+      "word": "grandma",
+      "file": "audio/grandma.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "grandpa": {
+      "word": "grandpa",
+      "file": "audio/grandpa.mp3",
+      "duration_seconds": 1.416,
+      "bytes": 11564
+    },
+    "me": {
+      "word": "me",
+      "file": "audio/me.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "family": {
+      "word": "family",
+      "file": "audio/family.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "cousin": {
+      "word": "cousin",
+      "file": "audio/cousin.mp3",
+      "duration_seconds": 1.248,
+      "bytes": 10220
+    },
+    "baby": {
+      "word": "baby",
+      "file": "audio/baby.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "uncle": {
+      "word": "uncle",
+      "file": "audio/uncle.mp3",
+      "duration_seconds": 1.416,
+      "bytes": 11564
+    },
+    "aunt": {
+      "word": "aunt",
+      "file": "audio/aunt.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "some": {
+      "word": "some",
+      "file": "audio/some.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "small": {
+      "word": "small",
+      "file": "audio/small.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "pet": {
+      "word": "pet",
+      "file": "audio/pet.mp3",
+      "duration_seconds": 0.912,
+      "bytes": 7532
+    },
+    "rabbit": {
+      "word": "rabbit",
+      "file": "audio/rabbit.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "fox": {
+      "word": "fox",
+      "file": "audio/fox.mp3",
+      "duration_seconds": 0.936,
+      "bytes": 7724
+    },
+    "miss": {
+      "word": "Miss",
+      "file": "audio/miss.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "panda": {
+      "word": "panda",
+      "file": "audio/panda.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "red_panda": {
+      "word": "red panda",
+      "file": "audio/red_panda.mp3",
+      "duration_seconds": 1.416,
+      "bytes": 11564
+    },
+    "cute": {
+      "word": "cute",
+      "file": "audio/cute.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "elephant": {
+      "word": "elephant",
+      "file": "audio/elephant.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "lion": {
+      "word": "lion",
+      "file": "audio/lion.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "giraffe": {
+      "word": "giraffe",
+      "file": "audio/giraffe.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "fast": {
+      "word": "fast",
+      "file": "audio/fast.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "farm": {
+      "word": "farm",
+      "file": "audio/farm.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "air": {
+      "word": "air",
+      "file": "audio/air.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "grape": {
+      "word": "grape",
+      "file": "audio/grape.mp3",
+      "duration_seconds": 1.176,
+      "bytes": 9644
+    },
+    "plant": {
+      "word": "plant",
+      "file": "audio/plant.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "seed": {
+      "word": "seed",
+      "file": "audio/seed.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "leaf": {
+      "word": "leaf",
+      "file": "audio/leaf.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "grow": {
+      "word": "grow",
+      "file": "audio/grow.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "sun": {
+      "word": "sun",
+      "file": "audio/sun.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "white": {
+      "word": "white",
+      "file": "audio/white.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "pink": {
+      "word": "pink",
+      "file": "audio/pink.mp3",
+      "duration_seconds": 1.224,
+      "bytes": 10028
+    },
+    "purple": {
+      "word": "purple",
+      "file": "audio/purple.mp3",
+      "duration_seconds": 1.344,
+      "bytes": 10988
+    },
+    "brown": {
+      "word": "brown",
+      "file": "audio/brown.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "rainbow": {
+      "word": "rainbow",
+      "file": "audio/rainbow.mp3",
+      "duration_seconds": 1.464,
+      "bytes": 11948
+    },
+    "number": {
+      "word": "number",
+      "file": "audio/number.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "zero": {
+      "word": "zero",
+      "file": "audio/zero.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "china": {
+      "word": "China",
+      "file": "audio/china.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "canada": {
+      "word": "Canada",
+      "file": "audio/canada.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "the_uk": {
+      "word": "the UK",
+      "file": "audio/the_uk.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "the_usa": {
+      "word": "the USA",
+      "file": "audio/the_usa.mp3",
+      "duration_seconds": 1.656,
+      "bytes": 13484
+    },
+    "student": {
+      "word": "student",
+      "file": "audio/student.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "eraser": {
+      "word": "eraser",
+      "file": "audio/eraser.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "pen": {
+      "word": "pen",
+      "file": "audio/pen.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "breakfast": {
+      "word": "breakfast",
+      "file": "audio/breakfast.mp3",
+      "duration_seconds": 1.368,
+      "bytes": 11180
+    },
+    "bread": {
+      "word": "bread",
+      "file": "audio/bread.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "also": {
+      "word": "also",
+      "file": "audio/also.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "meet": {
+      "word": "meet",
+      "file": "audio/meet.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "welcome": {
+      "word": "welcome",
+      "file": "audio/welcome.mp3",
+      "duration_seconds": 1.392,
+      "bytes": 11372
+    },
+    "make": {
+      "word": "make",
+      "file": "audio/make.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "cake": {
+      "word": "cake",
+      "file": "audio/cake.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "game": {
+      "word": "game",
+      "file": "audio/game.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "neighbour": {
+      "word": "neighbour",
+      "file": "audio/neighbour.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "class": {
+      "word": "class",
+      "file": "audio/class.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "grade": {
+      "word": "grade",
+      "file": "audio/grade.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "age": {
+      "word": "age",
+      "file": "audio/age.mp3",
+      "duration_seconds": 1.152,
+      "bytes": 9452
+    },
+    "old": {
+      "word": "old",
+      "file": "audio/old.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "head": {
+      "word": "head",
+      "file": "audio/head.mp3",
+      "duration_seconds": 0.984,
+      "bytes": 8108
+    },
+    "hair": {
+      "word": "hair",
+      "file": "audio/hair.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "foot": {
+      "word": "foot",
+      "file": "audio/foot.mp3",
+      "duration_seconds": 0.912,
+      "bytes": 7532
+    },
+    "feet": {
+      "word": "feet",
+      "file": "audio/feet.mp3",
+      "duration_seconds": 0.888,
+      "bytes": 7340
+    },
+    "hurt": {
+      "word": "hurt",
+      "file": "audio/hurt.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "bad": {
+      "word": "bad",
+      "file": "audio/bad.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "bite": {
+      "word": "bite",
+      "file": "audio/bite.mp3",
+      "duration_seconds": 1.008,
+      "bytes": 8300
+    },
+    "tongue": {
+      "word": "tongue",
+      "file": "audio/tongue.mp3",
+      "duration_seconds": 1.2,
+      "bytes": 9836
+    },
+    "kick": {
+      "word": "kick",
+      "file": "audio/kick.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "fruit": {
+      "word": "fruit",
+      "file": "audio/fruit.mp3",
+      "duration_seconds": 1.056,
+      "bytes": 8684
+    },
+    "ice_cream": {
+      "word": "ice-cream",
+      "file": "audio/ice_cream.mp3",
+      "duration_seconds": 1.656,
+      "bytes": 13484
+    },
+    "potato": {
+      "word": "potato",
+      "file": "audio/potato.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "tomato": {
+      "word": "tomato",
+      "file": "audio/tomato.mp3",
+      "duration_seconds": 1.488,
+      "bytes": 12140
+    },
+    "meat": {
+      "word": "meat",
+      "file": "audio/meat.mp3",
+      "duration_seconds": 1.08,
+      "bytes": 8876
+    },
+    "vegetables": {
+      "word": "vegetables",
+      "file": "audio/vegetables.mp3",
+      "duration_seconds": 1.464,
+      "bytes": 11948
+    },
+    "duck": {
+      "word": "duck",
+      "file": "audio/duck.mp3",
+      "duration_seconds": 1.104,
+      "bytes": 9068
+    },
+    "snake": {
+      "word": "snake",
+      "file": "audio/snake.mp3",
+      "duration_seconds": 1.128,
+      "bytes": 9260
+    },
+    "turtle": {
+      "word": "turtle",
+      "file": "audio/turtle.mp3",
+      "duration_seconds": 1.296,
+      "bytes": 10604
+    },
+    "animal": {
+      "word": "animal",
+      "file": "audio/animal.mp3",
+      "duration_seconds": 1.32,
+      "bytes": 10796
+    },
+    "cap": {
+      "word": "cap",
+      "file": "audio/cap.mp3",
+      "duration_seconds": 1.032,
+      "bytes": 8492
+    },
+    "watermelon": {
+      "word": "watermelon",
+      "file": "audio/watermelon.mp3",
+      "duration_seconds": 1.464,
+      "bytes": 11948
+    },
+    "strawberry": {
+      "word": "strawberry",
+      "file": "audio/strawberry.mp3",
+      "duration_seconds": 1.56,
+      "bytes": 12716
+    },
+    "sixteen": {
+      "word": "sixteen",
+      "file": "audio/sixteen.mp3",
+      "duration_seconds": 1.344,
+      "bytes": 10988
+    },
+    "seventeen": {
+      "word": "seventeen",
+      "file": "audio/seventeen.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    },
+    "eighteen": {
+      "word": "eighteen",
+      "file": "audio/eighteen.mp3",
+      "duration_seconds": 1.272,
+      "bytes": 10412
+    },
+    "nineteen": {
+      "word": "nineteen",
+      "file": "audio/nineteen.mp3",
+      "duration_seconds": 1.44,
+      "bytes": 11756
+    }
+  }
+}

@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' }
-android { namespace 'com.mili.daily'; compileSdk 35; defaultConfig { applicationId 'com.mili.daily'; minSdk 23; targetSdk 35; versionCode 8; versionName '5.0' } }
+android { namespace 'com.mili.daily'; compileSdk 35; defaultConfig { applicationId 'com.mili.daily'; minSdk 23; targetSdk 35; versionCode 10; versionName '5.1.1' } }
 
 dependencies { implementation 'androidx.core:core:1.15.0' }
