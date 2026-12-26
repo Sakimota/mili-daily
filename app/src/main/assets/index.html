@@ -28,8 +28,11 @@ body[data-theme="winter"]{--bg:#eaf4ff;--paper:#fbfdff;--ink:#29445f;--muted:#71
 .water-count{font-size:27px;font-weight:850;text-align:center;color:#328bc1;margin:14px 0 8px}
 .water-cups{display:flex;justify-content:center;gap:17px;margin:10px 0 15px}
 .water-cup{border:0;background:transparent;padding:4px;display:flex;flex-direction:column;align-items:center;gap:4px;color:#7b9bb0;font-size:11px}
-.water-cup .glass{font-size:39px;filter:none;opacity:.55;transition:.2s;position:relative}.water-cup.filled .glass{filter:none;opacity:1;color:#278dcc;text-shadow:0 0 12px #8bd5ff}
-.water-cup.filled .glass{filter:none;opacity:1;transform:translateY(-2px);text-shadow:0 0 12px #8bd5ff}
+.water-cup .glass{width:46px;height:57px;display:block;position:relative;overflow:hidden;border:2px solid #9ec8e0;border-top:3px solid #a2d0e6;border-radius:5px 5px 13px 13px;background:linear-gradient(100deg,#effbff,#fdfefe 56%,#e1f2fb);box-shadow:0 3px 7px #5c9dc129;transition:transform .2s,border-color .2s}
+.glass-water{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(180deg,#64c7f4 0%,#2f9ede 46%,#2581c6 100%);opacity:0;transition:height .28s ease,opacity .2s;border-radius:40% 45% 9px 9px / 7px 7px 9px 9px}
+.glass-water:before{content:'';position:absolute;top:0;left:-1px;right:-1px;height:8px;border-radius:50%;background:#9bdefb;box-shadow:0 2px 4px #319cdc44}
+.glass-shine{position:absolute;top:8px;left:5px;width:4px;height:35px;border-radius:4px;background:#fff9;pointer-events:none}
+.water-cup.filled .glass{transform:translateY(-2px);border-color:#78b8d8}.water-cup.filled .glass-water{height:73%;opacity:1}.water-cup.filled{color:#246c9b;font-weight:700}
 .water-controls{display:flex;justify-content:center;align-items:center;gap:15px}
 .water-controls button{width:42px;height:42px;border:0;border-radius:14px;background:#328bc1;color:white;font-size:22px;font-weight:800}
 .water-controls button:disabled{opacity:.35}
@@ -48,28 +51,67 @@ body[data-theme="winter"]{--bg:#eaf4ff;--paper:#fbfdff;--ink:#29445f;--muted:#71
 .water-day b{color:var(--ink)}
 @media(min-width:600px){.main-nav{top:0}}
 
-.task-manager{margin-top:12px;background:#fffaf3;border:1px solid var(--line);border-radius:16px;padding:13px}.task-manager-title{font-size:13px;font-weight:800;margin-bottom:9px}.task-manager-controls{display:flex;gap:7px}.task-manager-controls input{min-width:0;flex:1;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;background:white;color:var(--ink)}.task-manager-controls button{border:0;border-radius:10px;padding:9px 13px;background:var(--green);color:white;font-weight:700}.task-manager-note{font-size:10px;color:var(--muted);margin-top:8px}.custom-task-list{margin-top:8px}.custom-task-row{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:12px}.custom-task-row span{flex:1}.custom-task-row button{border:1px solid var(--line);border-radius:8px;background:white;padding:5px 8px;color:var(--ink);font-size:11px}.contact-card{background:#fffaf3;border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center}.contact-card img{width:190px;max-width:75%;height:auto;border-radius:12px;margin:10px auto}.vocab-selects{display:flex;gap:7px;margin:9px 0}.vocab-selects select{flex:1;min-width:0;padding:9px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}
+.vocab-selects{display:flex;gap:7px;margin:9px 0}.vocab-selects select{flex:1;min-width:0;padding:9px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}
+
+/* 5.1.2: small task-settings entry points and modal sheets */
+.section-head{align-items:center}.settings-pill{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:20px;padding:7px 13px;font-size:12px;font-weight:700;white-space:nowrap;box-shadow:0 2px 5px #53391b0b}
+.settings-pill:active,.feedback-entry:active,.water-cup:active{transform:scale(.98)}.section-note{font-size:11px;color:var(--muted);margin:8px 4px 0}
+.weekly-caption{display:flex;justify-content:space-between;gap:8px;color:var(--muted);margin:0 4px 9px;font-size:11px}.weekly-cards{display:grid;gap:10px}
+.weekly-card{padding:14px 15px;border:1px solid var(--line);background:var(--paper);border-radius:20px;box-shadow:var(--shadow)}
+.weekly-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.weekly-name{font-size:15px;font-weight:750;overflow-wrap:anywhere}.weekly-detail{color:var(--muted);font-size:11px;margin-top:5px}.weekly-total{font-size:20px;font-weight:850;color:var(--green);white-space:nowrap}.weekly-total small{font-size:11px;font-weight:600;color:var(--muted)}
+.weekly-track{height:8px;background:var(--orange2);border-radius:20px;margin:13px 0 11px;overflow:hidden}.weekly-fill{height:100%;background:var(--green);border-radius:20px;transition:width .2s}
+.weekly-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.weekly-actions .add,.weekly-actions .undo{min-height:38px}.weekly-actions button:disabled{opacity:.45;cursor:default}.weekly-state{margin-left:auto;font-size:11px;color:var(--muted)}.weekly-state.complete{color:var(--green);font-weight:750}.weekly-empty{background:var(--paper);border:1px dashed var(--line);border-radius:18px;text-align:center;padding:18px 14px;color:var(--muted);font-size:13px}.weekly-empty button{display:block;margin:10px auto 0}
+.feedback-entry{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:14px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);cursor:pointer}.feedback-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;font-size:24px;border-radius:15px;background:var(--orange2)}.feedback-text{flex:1}.feedback-text strong,.feedback-text small{display:block}.feedback-text strong{font-size:15px}.feedback-text small{font-size:11px;color:var(--muted);margin-top:5px}.feedback-arrow{font-size:26px;color:var(--muted)}
+body.popup-open{overflow:hidden}
+.popup-backdrop[hidden]{display:none!important}.popup-backdrop{position:fixed;inset:0;z-index:500;background:rgba(46,35,27,.48);display:flex;align-items:flex-end;justify-content:center;padding:14px 10px max(10px,env(safe-area-inset-bottom));overscroll-behavior:contain;animation:popupFade .18s ease}
+.popup-sheet{background:var(--paper);color:var(--ink);width:min(100%,488px);max-height:calc(100vh - 30px);max-height:calc(100dvh - 30px);border:1px solid var(--line);border-radius:26px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px #3225153d;animation:popupSlide .24s ease}
+.popup-grip{width:38px;height:4px;background:var(--line);border-radius:20px;margin:8px auto 0;flex:none}.popup-head{display:flex;align-items:flex-start;justify-content:space-between;padding:12px 17px 14px;gap:12px;border-bottom:1px solid var(--line)}.popup-head h2{font-size:20px;margin:0;line-height:1.25}.popup-head p{font-size:12px;line-height:1.55;color:var(--muted);margin:5px 0 0}.popup-close{width:36px;height:36px;background:var(--orange2);color:var(--ink);border:0;border-radius:50%;font-size:24px;line-height:1;flex:none;cursor:pointer}
+.popup-body{min-height:0;overflow:auto;padding:14px 17px;overscroll-behavior:contain}.settings-list{display:grid;gap:9px}.settings-row{display:flex;align-items:flex-start;gap:9px;padding:11px;border:1px solid var(--line);border-radius:15px;background:var(--bg)}.settings-fields{flex:1;min-width:0;display:grid;gap:9px}.settings-field-label{display:block;font-size:11px;color:var(--muted);font-weight:650;margin-bottom:5px}.settings-input{display:block;width:100%;min-height:40px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:9px 10px;font-size:14px;outline:none}.settings-input:focus{border-color:var(--green);box-shadow:0 0 0 2px var(--orange2)}.settings-remove{flex:none;min-height:40px;margin-top:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:#b36b62;font-size:12px;padding:8px}.settings-target-line{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px}.settings-target{width:70px}.outline-add{width:100%;background:transparent;border:1.5px dashed var(--green);border-radius:13px;color:var(--green);font-size:14px;font-weight:750;padding:11px;margin:12px 0 2px;cursor:pointer}.popup-note{font-size:12px;line-height:1.65;color:var(--muted);margin:10px 0 0}.settings-error{font-size:12px;color:#bf5549;margin:10px 0 0}.setting-empty{padding:14px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:13px}
+.popup-actions{display:flex;gap:10px;padding:13px 17px max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper);flex:none}.popup-actions button{flex:1;min-height:46px;border:0;border-radius:13px;font-size:15px;font-weight:750;cursor:pointer}.popup-secondary{color:var(--ink);background:var(--orange2)}.popup-primary{color:#fff;background:var(--green)}.feedback-sheet{max-width:390px}.feedback-body{text-align:center}.feedback-body>p:first-child{font-size:14px;line-height:1.7;margin:0 0 12px}.qr-frame{margin:0 auto;max-width:250px;background:#fff;padding:8px;border:1px solid var(--line);border-radius:16px}.qr-frame img{display:block;width:100%;height:auto;max-height:37vh;object-fit:contain;border-radius:8px}
+.toast{z-index:1001}
+@keyframes popupFade{from{opacity:0}to{opacity:1}}@keyframes popupSlide{from{transform:translateY(20px);opacity:.5}to{transform:translateY(0);opacity:1}}
+@media(min-width:600px){.popup-backdrop{align-items:center}.popup-grip{display:none}.popup-head{padding-top:16px}}
+@media(prefers-reduced-motion:reduce){.popup-backdrop,.popup-sheet{animation:none}}
 </style></head>
 <body><main class="wrap">
 <header class="top"><div><div class="brand">🌾 米粒的日常</div><div class="sub">每天进步一点点，收获满满小幸福</div></div><div class="date" id="date"></div></header><nav class="main-nav" aria-label="主页面切换"><button id="navCheckin" class="active" type="button">☀️ 每日打卡</button><button id="navMore" type="button">🧺 更多功能</button></nav><div class="page-tip">点击上方切换页面，也可以左右滑动切换</div>
 <section class="hero"><small>今日份的小目标</small><h1>今天也要加油呀！</h1><p>完成每日任务，收集香香的米粒。攒满 10 颗，就能合成一碗甜甜的汤圆。</p><div class="stats"><div class="stat"><strong id="rice">0</strong><span>🌾 当前米粒</span></div><div class="stat"><strong id="bowls">0</strong><span>🍡 已合成汤圆</span></div></div></section>
-<section class="section"><div class="section-head"><h2>☀️ 每日打卡</h2><span class="hint">每完成一项，获得 1 颗米粒</span></div><div class="date-tools" id="dateTools"><button class="date-chip active" data-offset="0">今天</button><button class="date-chip" data-offset="-1">昨天</button><button class="date-chip" data-offset="-2">前天</button><span class="hint" id="editHint" style="align-self:center">可补最近两天的打卡</span></div><div class="tasks" id="tasks">
+<section class="section"><div class="section-head"><h2>☀️ 每日打卡</h2><button class="settings-pill" id="openDailySettings" type="button" aria-label="设置每日任务">⚙ 自定义</button></div><div class="date-tools" id="dateTools"><button class="date-chip active" data-offset="0">今天</button><button class="date-chip" data-offset="-1">昨天</button><button class="date-chip" data-offset="-2">前天</button><span class="hint" id="editHint" style="align-self:center">可补最近两天的打卡</span></div><div class="tasks" id="tasks">
 <div class="task" data-task="homework"><button class="check" aria-label="完成家庭作业"></button><div><div class="task-name">📚 家庭作业</div><div class="task-desc">认真完成今天的学习任务</div></div><div class="reward">+1 米粒</div></div>
 <div class="task" data-task="cream"><button class="check" aria-label="完成涂面霜"></button><div><div class="task-name">🧴 涂面霜</div><div class="task-desc">照顾好自己的小脸蛋</div></div><div class="reward">+1 米粒</div></div>
 <div class="task" data-task="reading"><button class="check" aria-label="完成阅读书本"></button><div><div class="task-name">📖 阅读书本</div><div class="task-desc">读一读喜欢的故事或书籍</div></div><div class="reward">+1 米粒</div></div>
-</div><div class="task-manager"><div class="task-manager-title">⚙️ 自定义每日打卡</div><div class="task-manager-controls"><input id="newDailyTask" maxlength="24" placeholder="输入新的每日打卡项目"><button id="addDailyTask" type="button">添加</button></div><div id="dailyTaskList" class="custom-task-list"></div><div class="task-manager-note">可新增、重命名或删除项目；历史记录仍会保留。</div></div></section>
-<section class="section"><div class="section-head"><h2>💃 舞蹈练习</h2><span class="hint">每次练习 +1 米粒 · 每周目标 2 次</span></div><div class="dance"><div class="dance-row"><div><div class="dance-title">本周舞蹈打卡 · 每次奖励 1 颗米粒</div><div class="dance-sub" id="weekrange">新的一周，继续闪闪发光</div></div><div class="dance-count"><span id="danceCount">0</span><small style="font-size:12px;color:#87917e"> / 2 次</small></div></div><div class="progress"><div class="bar" id="danceBar"></div></div><div class="dance-actions"><button class="add" id="danceAdd">＋ 记录一次练习</button><button class="undo" id="danceUndo">撤销一次</button><span class="hint" id="danceStatus"></span></div></div><div class="task-manager"><div class="task-manager-title">🗓️ 自定义每周打卡</div><div class="task-manager-controls"><input id="newWeeklyTask" maxlength="24" placeholder="输入每周目标，例如：练习钢琴"><button id="addWeeklyTask" type="button">添加</button></div><div id="weeklyTaskList" class="custom-task-list"></div><div class="task-manager-note">每周目标独立记录完成次数，不影响每日任务奖励。</div></div></section>
+</div><div class="section-note">每完成一项，获得 1 颗米粒</div></section>
+<section class="section"><div class="section-head"><h2>🗓️ 每周计划</h2><button class="settings-pill" id="openWeeklySettings" type="button" aria-label="设置每周计划">⚙ 自定义</button></div>
+<div class="weekly-caption"><span id="weeklyRange"></span><span>每次记录 +1 米粒</span></div>
+<div id="weeklyCards" class="weekly-cards"></div></section>
 <section class="section"><div class="section-head"><h2>📚 英语单词卡片</h2><span class="hint" id="vocabBookHint">人教版 PEP · 三年级下册</span></div><div class="vocab-wrap"><div class="vocab-selects"><select id="vocabGrade"><option value="1">一年级 · 新起点</option><option value="2">二年级 · 新起点</option><option value="3" selected>三年级 · PEP</option></select><select id="vocabTerm"><option value="1">上册</option><option value="2" selected>下册</option></select></div><div class="vocab-top"><strong>🌟 每天认识 5 个单词</strong><span class="vocab-count" id="vocabCount">今日 1 / 5</span></div><div class="vocab-progress"><i id="vocabProgress"></i></div><div class="word-card"><div class="word-unit" id="wordUnit">Unit 1 · Welcome back to school</div><div class="word-en" id="wordEn">China</div><div class="word-ipa" id="wordIpa">/ˈtʃaɪ.nə/</div><div class="word-cn" id="wordCn">中国</div><div class="word-example" id="wordExample">I'm from China. · 我来自中国。</div></div><div class="vocab-actions"><button class="vocab-prev" id="wordPrev">上一个</button><button class="vocab-speak" id="wordSpeak">🔊 听单词</button><button class="vocab-next" id="wordNext">下一个</button></div><div class="vocab-mark"><button id="wordKnown">✓ 我认识</button><button id="wordReview">↻ 再复习</button></div><div class="vocab-note" id="vocabNote">内置美式英语女声 · 无网也能听。每日学习5个词奖励1颗米粒（每天一次）。</div></div></section><section class="section"><div class="section-head"><h2>🍡 我的汤圆碗</h2><span class="hint">10 颗米粒 = 1 碗汤圆</span></div><div class="bowl-card"><div class="bowl-row"><div class="bowl-icon">🍡</div><div class="bowl-text"><strong id="bowlTitle">再收集 10 颗米粒吧！</strong><p id="bowlDesc">每一次认真完成任务，都离汤圆更近一步。</p></div></div><div class="rice-track"><div class="rice-fill" id="riceFill"></div></div><div class="rice-caption"><span id="progressText">0 / 10 颗米粒</span><span>下一碗汤圆</span></div></div></section>
 <section class="section"><div class="section-head"><h2>🛍️ 汤圆兑换商店</h2><span class="hint">3 碗汤圆兑换一套皮肤</span></div><div class="shop-card"><div class="shop-balance" id="shopBalance">可用汤圆：0 碗</div><div class="skin-grid"><div class="skin"><div class="skin-art" style="background:linear-gradient(135deg,#d8edff,#f5fbff)">☃️❄️🍡</div><h3>❄️ 冬日暖暖</h3><p>冰雪蓝、飘雪与围巾汤圆</p><button id="winterBtn">3 碗汤圆兑换</button></div><div class="skin"><div class="skin-art" style="background:linear-gradient(135deg,#ffcfb8,#ffe8a8)">🏮🧧🍡</div><h3>🏮 春节喜乐</h3><p>中国红、灯笼与新春烟花</p><button id="springBtn">3 碗汤圆兑换</button></div></div><div class="shop-note">每套皮肤只需兑换一次，永久拥有。拥有后可随时免费切换；默认暖暖主题始终免费。</div></div></section>
 <section class="section" id="waterSection"><div class="section-head"><h2>💧 喝水记录</h2><span class="hint">生活记录 · 不参与打卡奖励</span></div>
 <div class="water-card"><div class="water-head"><div><h2>今天喝了几杯水？</h2><div class="water-sub">每天最多记录 3 杯，不需要打卡</div></div><span style="font-size:30px">💧</span></div>
-<div class="water-count" id="waterCount">0 / 3 杯</div><div class="water-cups" id="waterCups"><button class="water-cup" data-cup="1"><span class="glass">🥛</span><span>第1杯</span></button><button class="water-cup" data-cup="2"><span class="glass">🥛</span><span>第2杯</span></button><button class="water-cup" data-cup="3"><span class="glass">🥛</span><span>第3杯</span></button></div>
+<div class="water-count" id="waterCount">0 / 3 杯</div><div class="water-cups" id="waterCups"><button class="water-cup" data-cup="1"><span class="glass" aria-hidden="true"><span class="glass-water"></span><span class="glass-shine"></span></span><span>第1杯</span></button><button class="water-cup" data-cup="2"><span class="glass" aria-hidden="true"><span class="glass-water"></span><span class="glass-shine"></span></span><span>第2杯</span></button><button class="water-cup" data-cup="3"><span class="glass" aria-hidden="true"><span class="glass-water"></span><span class="glass-shine"></span></span><span>第3杯</span></button></div>
 <div class="water-controls"><button id="waterMinus" type="button" aria-label="减少一杯">−</button><strong id="waterValue">0 杯</strong><button id="waterPlus" type="button" aria-label="增加一杯">＋</button></div><div class="water-note">只保存喝水数量，不会获得或扣除米粒。</div></div>
 <div class="water-month"><div class="water-month-head"><button id="waterMonthPrev" type="button">‹</button><strong id="waterMonthTitle">月度喝水汇总</strong><button id="waterMonthNext" type="button">›</button></div><div class="water-stats"><div class="water-stat"><span>本月累计</span><b id="waterTotal">0 杯</b></div><div class="water-stat"><span>每日平均</span><b id="waterAverage">0 杯</b></div><div class="water-stat"><span>记录天数</span><b id="waterDays">0 天</b></div><div class="water-stat"><span>喝满3杯</span><b id="waterFullDays">0 天</b></div></div><div class="water-days" id="waterDayList"></div></div></section><section class="section"><div class="section-head"><h2>🗓️ 打卡日历</h2><span class="hint">点选日期查看记录</span></div><div class="calendar"><div class="cal-head"><button class="cal-nav" id="calPrev" aria-label="上个月">‹</button><strong id="calMonth"></strong><button class="cal-nav" id="calNext" aria-label="下个月">›</button></div><div class="cal-grid" id="calGrid"></div><div class="cal-detail" id="calDetail">绿色小点代表当天完成过任务。</div></div></section><section class="section"><div class="section-head"><h2>🌷 今日小结</h2><span class="hint">只记录在这台设备上</span></div><div class="history" id="summary">今天还没有完成任务哦。选一个小目标开始吧！</div><button class="share-btn" id="shareBtn">🎀 生成今日打卡图片并分享</button></section>
-<section class="section"><div class="section-head"><h2>💌 联系作者 / 意见反馈</h2></div><div class="contact-card"><strong>如果你觉得这个 App 好用，欢迎添加作者微信！</strong><p>有任何建议或使用问题，也欢迎告诉我。</p><img src="wechat_qr.jpg" alt="作者微信二维码"><div class="hint">长按二维码或截图后使用微信扫一扫</div></div></section><div class="foot">米粒的日常 5.1.1 · 每一份坚持都值得奖励 ✨</div></main><div class="toast" id="toast"></div><div id="celebrate" role="dialog" aria-modal="true" aria-label="今日任务全部完成"><div class="panel"><div class="big">🎉🍡</div><h2>今天的任务完成啦！</h2><p>米粒今天认真又努力！<br>给自己一个大大的拥抱吧！</p><button id="celebrateClose">太棒啦！</button></div></div>
+<section class="section" id="feedbackSection"><button class="feedback-entry" id="openFeedback" type="button"><span class="feedback-icon">💌</span><span class="feedback-text"><strong>联系作者 / 意见反馈</strong><small>喜欢这个 App？欢迎留下建议</small></span><span class="feedback-arrow" aria-hidden="true">›</span></button></section><div class="foot">米粒的日常 5.1.2 · 每一份坚持都值得奖励 ✨</div></main><div class="toast" id="toast"></div><div id="celebrate" role="dialog" aria-modal="true" aria-label="今日任务全部完成"><div class="panel"><div class="big">🎉🍡</div><h2>今天的任务完成啦！</h2><p>米粒今天认真又努力！<br>给自己一个大大的拥抱吧！</p><button id="celebrateClose">太棒啦！</button></div></div>
 <div class="merge-overlay" id="mergeOverlay"><div class="merge-panel"><div class="merge-rice">🌾 🌾 🌾</div><div class="merge-bowl">🍡</div><h2>汤圆合成成功！</h2><p>10颗米粒汇聚成一碗甜甜的汤圆</p><button id="mergeClose">收下汤圆</button></div></div>
+<div class="popup-backdrop" id="settingsPopup" hidden aria-hidden="true">
+<div class="popup-sheet settings-sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="popup-grip" aria-hidden="true"></div>
+  <header class="popup-head"><div><h2 id="settingsTitle">自定义任务</h2><p id="settingsSubtitle"></p></div><button class="popup-close" type="button" id="settingsClose" aria-label="关闭设置">×</button></header>
+  <div class="popup-body"><div id="settingsList" class="settings-list"></div>
+  <button class="outline-add" id="settingsAdd" type="button">＋ 添加新任务</button>
+  <p class="popup-note" id="settingsNote">改名会保留原记录；删除任务不会扣除已获得的米粒。</p><p class="settings-error" id="settingsError" role="alert" hidden></p></div>
+  <footer class="popup-actions"><button class="popup-secondary" id="settingsCancel" type="button">取消</button><button class="popup-primary" id="settingsSave" type="button">保存设置</button></footer>
+</div></div>
+<div class="popup-backdrop" id="feedbackPopup" hidden aria-hidden="true">
+<div class="popup-sheet feedback-sheet" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+  <div class="popup-grip" aria-hidden="true"></div>
+  <header class="popup-head"><div><h2 id="feedbackTitle">联系作者</h2><p>谢谢你喜欢米粒的日常 🌾</p></div><button class="popup-close" type="button" id="feedbackClose" aria-label="关闭二维码">×</button></header>
+  <div class="popup-body feedback-body"><p>如果你觉得这个 App 好用，欢迎添加作者微信！有任何建议，也欢迎告诉我。</p>
+  <div class="qr-frame"><img src="wechat_qr.jpg" alt="作者提供的微信二维码"></div><p class="popup-note">截图保存后，用微信扫一扫添加好友。</p></div>
+  <footer class="popup-actions"><button class="popup-primary" type="button" id="feedbackDone">知道啦</button></footer>
+</div></div>
 <script>
-const KEY='mili_daily_v1';let state={days:{},dance:{},spentBowls:0,ownedSkins:[],theme:'default'};try{state=JSON.parse(localStorage.getItem(KEY))||state}catch(e){};state.days=state.days||{};state.dance=state.dance||{};state.vocabRewards=state.vocabRewards||{};state.spentBowls=Number(state.spentBowls)||0;state.ownedSkins=Array.isArray(state.ownedSkins)?state.ownedSkins:[];
+const KEY='mili_daily_v1';const oldSave=localStorage.getItem(KEY);let state={days:{},dance:{},spentBowls:0,ownedSkins:[],theme:'default'};try{state=JSON.parse(oldSave)||state}catch(e){};state.days=state.days||{};state.dance=state.dance||{};state.vocabRewards=state.vocabRewards||{};state.spentBowls=Number(state.spentBowls)||0;state.ownedSkins=Array.isArray(state.ownedSkins)?state.ownedSkins:[];
 state.theme=state.theme||'default';state.water=state.water||{};
 /* 5.0：将现有功能分为打卡页和更多功能页，原有业务逻辑与数据键保持不变 */
 (function setupPages(){
@@ -80,7 +122,7 @@ state.theme=state.theme||'default';state.water=state.water||{};
  const sections=[...main.querySelectorAll(':scope > .section')];
  sections.forEach(sec=>{
    const heading=sec.querySelector('.section-head h2')?.textContent||'';
-   if(heading.includes('汤圆兑换商店')||heading.includes('打卡日历')||heading.includes('今日小结')||heading.includes('喝水记录')) more.appendChild(sec);
+   if(heading.includes('汤圆兑换商店')||heading.includes('打卡日历')||heading.includes('今日小结')||heading.includes('喝水记录')||sec.id==='feedbackSection') more.appendChild(sec);
    else checkin.appendChild(sec);
  });
  const hero=main.querySelector(':scope > .hero');if(hero)checkin.insertBefore(hero,checkin.firstChild);
@@ -95,27 +137,200 @@ state.theme=state.theme||'default';state.water=state.water||{};
  main.addEventListener('touchend',e=>{if(!sx)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>75&&Math.abs(dx)>Math.abs(dy)*1.25){show(dx<0?'more':'checkin')}sx=0;sy=0},{passive:true});
 })();
 
-const defaultDaily=[{id:'homework',name:'📚 家庭作业',desc:'认真完成今天的学习任务'},{id:'cream',name:'🧴 涂面霜',desc:'照顾好自己的小脸蛋'},{id:'reading',name:'📖 阅读书本',desc:'读一读喜欢的故事或书籍'}];state.dailyDefs=Array.isArray(state.dailyDefs)?state.dailyDefs:defaultDaily;state.weeklyDefs=Array.isArray(state.weeklyDefs)?state.weeklyDefs:[];state.weeklyDone=state.weeklyDone||{};let tasks=state.dailyDefs.map(x=>x.id);let names=Object.fromEntries(state.dailyDefs.map(x=>[x.id,x.name]));
-function renderTaskDefinitions(){tasks=state.dailyDefs.map(x=>x.id);names=Object.fromEntries(state.dailyDefs.map(x=>[x.id,x.name]));const box=document.getElementById('tasks');box.innerHTML='';state.dailyDefs.forEach(item=>{const row=document.createElement('div');row.className='task';row.dataset.task=item.id;row.innerHTML=`<button class="check" aria-label="完成任务"></button><div><div class="task-name"></div><div class="task-desc">自定义每日目标</div></div><div class="reward">+1 米粒</div>`;row.querySelector('.task-name').textContent=item.name;row.querySelector('.check').setAttribute('aria-label','完成'+item.name);box.appendChild(row)});const dailyList=document.getElementById('dailyTaskList');dailyList.innerHTML='';state.dailyDefs.forEach((item,i)=>{const row=document.createElement('div');row.className='custom-task-row';const label=document.createElement('span');label.textContent=item.name;const edit=document.createElement('button');edit.textContent='改名';edit.onclick=()=>{const v=prompt('修改每日任务名称',item.name);if(v&&v.trim()){state.dailyDefs[i].name=v.trim();save()}};const del=document.createElement('button');del.textContent='删除';del.onclick=()=>{if(confirm('确定删除这个每日任务吗？历史打卡记录保留，但该任务不再显示。')){state.dailyDefs.splice(i,1);save()}};row.append(label,edit,del);dailyList.appendChild(row)});const list=document.getElementById('weeklyTaskList');list.innerHTML='';state.weeklyDefs.forEach((item,i)=>{const row=document.createElement('div');row.className='custom-task-row';const n=(state.weeklyDone[weekKey]||{})[item.id]||0;const label=document.createElement('span');label.textContent=`${item.name} · 本周 ${n} 次`;const done=document.createElement('button');done.textContent='记录一次';done.onclick=()=>{if(!state.weeklyDone[weekKey])state.weeklyDone[weekKey]={};state.weeklyDone[weekKey][item.id]=n+1;save()};const edit=document.createElement('button');edit.textContent='改名';edit.onclick=()=>{const v=prompt('修改每周目标名称',item.name);if(v&&v.trim()){state.weeklyDefs[i].name=v.trim();save()}};const del=document.createElement('button');del.textContent='删除';del.onclick=()=>{if(confirm('确定删除这个每周目标吗？')){state.weeklyDefs.splice(i,1);save()}};row.append(label,done,edit,del);list.appendChild(row)})}
-
-
+// 5.1.2: all weekly plans are ordinary, removable user plans.
+const defaultDaily=[{id:'homework',name:'📚 家庭作业',desc:'认真完成今天的学习任务'},{id:'cream',name:'🧴 涂面霜',desc:'照顾好自己的小脸蛋'},{id:'reading',name:'📖 阅读书本',desc:'读一读喜欢的故事或书籍'}];
+const LEGACY_DANCE='legacy_dance';
+function count(v){return Math.max(0,Math.floor(Number(v)||0))}
+function target(v){return Math.min(99,Math.max(1,count(v)||2))}
+state.dailyDefs=Array.isArray(state.dailyDefs)?state.dailyDefs:defaultDaily.map(x=>({...x}));
+state.weeklyDefs=Array.isArray(state.weeklyDefs)?state.weeklyDefs:[];
+state.weeklyDone=state.weeklyDone||{}; // 5.1.1 aggregate-only weekly history (no extra reward)
+state.weeklyRecords=state.weeklyRecords||{}; // new per-day counts, each count gives one rice grain
+state.dailyNames=state.dailyNames||{};state.weeklyNames=state.weeklyNames||{};
+if(state.weeklyPlanSchema!==2){
+  state.weeklyDefs=state.weeklyDefs.filter(x=>x.id!==LEGACY_DANCE).map(x=>({...x,target:target(x.target)}));
+  // Only upgraded installs receive the old dance plan. A brand-new install starts with no weekly plan.
+  if(oldSave)state.weeklyDefs.unshift({id:LEGACY_DANCE,name:'💃 舞蹈练习',target:2});
+  state.weeklyPlanSchema=2;
+}
+state.weeklyDefs=state.weeklyDefs.map(x=>({...x,target:target(x.target)}));
+state.weeklyNames[LEGACY_DANCE]=state.weeklyNames[LEGACY_DANCE]||{name:'💃 舞蹈练习',target:2};
+function rememberNames(){
+ state.dailyDefs.forEach(d=>state.dailyNames[d.id]=d.name);
+ state.weeklyDefs.forEach(d=>state.weeklyNames[d.id]={name:d.name,target:target(d.target)});
+}
+rememberNames();localStorage.setItem(KEY,JSON.stringify(state));
+let tasks=state.dailyDefs.map(x=>x.id),names=Object.fromEntries(state.dailyDefs.map(x=>[x.id,x.name]));
+function renderTaskDefinitions(){
+ tasks=state.dailyDefs.map(x=>x.id);names=Object.fromEntries(state.dailyDefs.map(x=>[x.id,x.name]));
+ const box=document.getElementById('tasks');box.innerHTML='';
+ if(!state.dailyDefs.length){const empty=document.createElement('div');empty.className='weekly-empty';empty.textContent='还没有每日任务';const add=document.createElement('button');add.className='settings-pill';add.textContent='＋ 添加任务';add.onclick=()=>openSettings('daily');empty.appendChild(add);box.appendChild(empty);}
+ state.dailyDefs.forEach(item=>{
+   const row=document.createElement('div');row.className='task';row.dataset.task=item.id;
+   row.innerHTML='<button class="check" aria-label="完成任务"></button><div style="flex:1;min-width:0"><div class="task-name" style="overflow-wrap:anywhere"></div><div class="task-desc"></div></div><div class="reward">+1 米粒</div>';
+   row.querySelector('.task-name').textContent=item.name;row.querySelector('.task-desc').textContent=item.desc||'每日小目标';row.querySelector('.check').setAttribute('aria-label','完成'+item.name);box.appendChild(row);
+ });
+}
 const pad=n=>String(n).padStart(2,'0');const dateKey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;const today=dateKey(new Date());
-function weekStart(d){let x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-(x.getDay()+6)%7);return x}const monday=weekStart(new Date());const weekKey=dateKey(monday);const weekEnd=new Date(monday);weekEnd.setDate(monday.getDate()+6);
-renderTaskDefinitions();document.getElementById('addDailyTask').onclick=()=>{const input=document.getElementById('newDailyTask'),v=input.value.trim();if(!v)return;const id='custom_'+Date.now();state.dailyDefs.push({id,name:v,desc:'自定义每日目标'});input.value='';save()};document.getElementById('addWeeklyTask').onclick=()=>{const input=document.getElementById('newWeeklyTask'),v=input.value.trim();if(!v)return;state.weeklyDefs.push({id:'weekly_'+Date.now(),name:v});input.value='';save()};
-function save(){localStorage.setItem(KEY,JSON.stringify(state));render()}
-function allGrains(){const taskGrains=Object.values(state.days).reduce((n,d)=>n+(d.tasks||[]).length,0);const danceGrains=Object.values(state.dance).reduce((n,v)=>n+(Number(v)||0),0);const vocabGrains=Object.keys(state.vocabRewards||{}).length;return taskGrains+danceGrains+vocabGrains}function availableBowls(){return Math.max(0,Math.floor(allGrains()/10)-(Number(state.spentBowls)||0))}function danceThisWeek(){return Object.entries(state.dance).filter(([k])=>k>=weekKey&&k<=dateKey(weekEnd)).reduce((n,[,v])=>n+v,0)}
+function weekStart(d){let x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-(x.getDay()+6)%7);return x}
+function weekBounds(k){const d=weekStart(new Date(k+'T12:00:00'));const end=new Date(d);end.setDate(d.getDate()+6);return {start:dateKey(d),end:dateKey(end),label:(d.getMonth()+1)+'/'+d.getDate()+' – '+(end.getMonth()+1)+'/'+end.getDate()};}
+function save(){rememberNames();localStorage.setItem(KEY,JSON.stringify(state));render();}
+function weeklyOnDay(id,k){return count(state.weeklyRecords[k]?.[id])+(id===LEGACY_DANCE?count(state.dance[k]):0);}
+function weeklyForWeek(id,k){const {start,end}=weekBounds(k);
+ let total=count(state.weeklyDone[start]?.[id]);
+ for(const dayKey of Object.keys(state.weeklyRecords))if(dayKey>=start&&dayKey<=end)total+=count(state.weeklyRecords[dayKey]?.[id]);
+ if(id===LEGACY_DANCE)for(const [dayKey,n] of Object.entries(state.dance))if(dayKey>=start&&dayKey<=end)total+=count(n);
+ return total;
+}
+function weeklyItemsForDate(k,includeActive=true){const ids=new Set(includeActive?state.weeklyDefs.map(x=>x.id):[]);Object.keys(state.weeklyRecords[k]||{}).forEach(id=>{if(weeklyOnDay(id,k)>0)ids.add(id)});if(count(state.dance[k]))ids.add(LEGACY_DANCE);return [...ids].map(id=>{const active=state.weeklyDefs.find(x=>x.id===id),stored=state.weeklyNames[id]||{name:'已删除周计划',target:2};const item=active||stored;return {id,name:item.name,target:target(item.target),today:weeklyOnDay(id,k),week:weeklyForWeek(id,k),archived:!active};});}
+function weeklyDayTotal(k){return Object.values(state.weeklyRecords[k]||{}).reduce((n,v)=>n+count(v),0)+count(state.dance[k]);}
+function allGrains(){
+ const taskGrains=Object.values(state.days).reduce((n,d)=>n+(d.tasks||[]).length,0);
+ const danceGrains=Object.values(state.dance).reduce((n,v)=>n+count(v),0);
+ const weeklyGrains=Object.values(state.weeklyRecords).reduce((n,row)=>n+Object.values(row||{}).reduce((sum,v)=>sum+count(v),0),0);
+ const vocabGrains=Object.keys(state.vocabRewards||{}).length;
+ return taskGrains+danceGrains+weeklyGrains+vocabGrains;
+}
+function availableBowls(){return Math.max(0,Math.floor(allGrains()/10)-(Number(state.spentBowls)||0));}
+function recordWeekly(id,delta){
+ if(!editableDate(selectedDate)){toast('只能补今天、昨天或前天的记录哦');return;}
+ const def=state.weeklyDefs.find(x=>x.id===id);if(!def)return;
+ const k=selectedDate, before=Math.floor(allGrains()/10);
+ if(delta>0){
+  const row=state.weeklyRecords[k]||(state.weeklyRecords[k]={});
+  row[id]=count(row[id])+1;
+ }else if(count(state.weeklyRecords[k]?.[id])){
+  const row=state.weeklyRecords[k];row[id]--;if(!row[id])delete row[id];if(!Object.keys(row).length)delete state.weeklyRecords[k];
+ }else if(id===LEGACY_DANCE&&count(state.dance[k])){
+  state.dance[k]--;if(!state.dance[k])delete state.dance[k];
+ }else{toast('所选日期还没有这项记录');return;}
+ const after=Math.floor(allGrains()/10);save();
+ if(delta>0&&after>before){showMergeAnimation();toast('太棒啦！合成一碗汤圆 🍡');}
+ else if(delta>0){toast('记录成功，获得 1 颗米粒 🌾');playTone('check');}
+ else{toast('已撤销一次记录');playTone('check');}
+}
+function renderWeeklyPlans(){
+ const box=document.getElementById('weeklyCards');box.innerHTML='';
+ document.getElementById('weeklyRange').textContent='本周 '+weekBounds(selectedDate).label;
+ if(!state.weeklyDefs.length){const empty=document.createElement('div');empty.className='weekly-empty';empty.textContent='安排适合自己的每周小目标吧';const button=document.createElement('button');button.className='settings-pill';button.textContent='＋ 添加周计划';button.onclick=()=>openSettings('weekly');empty.appendChild(button);box.appendChild(empty);return;}
+ state.weeklyDefs.forEach(item=>{
+ const n=weeklyForWeek(item.id,selectedDate),daily=weeklyOnDay(item.id,selectedDate),goal=target(item.target);
+ const card=document.createElement('div');card.className='weekly-card';card.dataset.weekly=item.id;
+ card.innerHTML='<div class="weekly-card-head"><div><div class="weekly-name"></div><div class="weekly-detail"></div></div><div class="weekly-total"><span></span><small></small></div></div><div class="weekly-track"><div class="weekly-fill"></div></div><div class="weekly-actions"><button class="add" type="button">＋ 记录一次</button><button class="undo" type="button">撤销</button><span class="weekly-state"></span></div>';
+ card.querySelector('.weekly-name').textContent=item.name;
+ card.querySelector('.weekly-detail').textContent=(selectedDate===today?'今天':'所选日期')+' '+daily+' 次';
+ card.querySelector('.weekly-total span').textContent=n;card.querySelector('.weekly-total small').textContent=' / '+goal+' 次';
+ card.querySelector('.weekly-fill').style.width=Math.min(n/goal,1)*100+'%';
+ const status=card.querySelector('.weekly-state');status.textContent=n>=goal?'✓ 已达标':'还差 '+(goal-n)+' 次';status.classList.toggle('complete',n>=goal);
+ const add=card.querySelector('.add'),undo=card.querySelector('.undo');add.disabled=!editableDate(selectedDate);undo.disabled=!editableDate(selectedDate)||daily===0;
+ add.onclick=()=>recordWeekly(item.id,1);undo.onclick=()=>recordWeekly(item.id,-1);box.appendChild(card);
+ });
+}
 let calMonth=new Date(new Date().getFullYear(),new Date().getMonth(),1),calSelected=today;let selectedDate=today;function shiftDate(offset){let d=new Date();d.setDate(d.getDate()+offset);return dateKey(d)}function editableDate(k){return k>=shiftDate(-2)&&k<=today}function day(k=selectedDate){if(!state.days[k])state.days[k]={tasks:[]};return state.days[k]}function chooseDate(k){selectedDate=k;calSelected=k;document.querySelectorAll('.date-chip').forEach(b=>b.classList.toggle('active',shiftDate(Number(b.dataset.offset))===k));render();}
-function drawCalendar(){const grid=document.getElementById('calGrid');if(!grid)return;document.getElementById('calMonth').textContent=`${calMonth.getFullYear()}年${calMonth.getMonth()+1}月`;grid.innerHTML='';['日','一','二','三','四','五','六'].forEach(w=>{let e=document.createElement('div');e.className='cal-week';e.textContent=w;grid.appendChild(e)});const first=new Date(calMonth.getFullYear(),calMonth.getMonth(),1),start=new Date(first);start.setDate(1-first.getDay());for(let i=0;i<42;i++){let d=new Date(start);d.setDate(start.getDate()+i);let key=dateKey(d),record=state.days[key],done=record&&record.tasks&&record.tasks.length;let b=document.createElement('button');b.className='cal-day'+(d.getMonth()!==calMonth.getMonth()?' muted':'')+(key===today?' today':'')+(key===calSelected?' active':'')+(done?' has-work':'');b.textContent=d.getDate();b.setAttribute('aria-label',`${key}${done?' 已完成任务':''}`);b.addEventListener('click',()=>{chooseDate(key)});grid.appendChild(b)}const rec=state.days[calSelected],n=rec?.tasks?.length||0,dance=state.dance[calSelected]||0;document.getElementById('calDetail').textContent=`${calSelected}：${n?`完成 ${n} 项日常任务，获得 ${n} 颗米粒`:'暂无日常任务记录'}${dance?`；舞蹈练习 ${dance} 次`:''}。`}
+// Settings dialog: edits are a draft until Save, Cancel/Back does not change data.
+let activePopup=null,lastFocus=null,settingsMode='daily',settingsDraft=[],settingsSequence=0;
+const $=id=>document.getElementById(id);
+function openPopup(id){
+ if(activePopup)closeMiliPopup();
+ lastFocus=document.activeElement;activePopup=$(id);activePopup.hidden=false;activePopup.setAttribute('aria-hidden','false');document.body.classList.add('popup-open');
+ const close=activePopup.querySelector('.popup-close');if(close)close.focus();
+}
+function closeMiliPopup(){
+ if(!activePopup)return false;activePopup.hidden=true;activePopup.setAttribute('aria-hidden','true');activePopup=null;document.body.classList.remove('popup-open');settingsDraft=[];
+ if(lastFocus&&typeof lastFocus.focus==='function')lastFocus.focus();return true;
+}
+window.closeMiliPopup=closeMiliPopup;
+function newPlanId(){settingsSequence++;return 'plan_'+Date.now().toString(36)+'_'+settingsSequence.toString(36);}
+function renderSettingsDraft(){
+ const list=$('settingsList');list.innerHTML='';$('settingsError').hidden=true;
+ if(!settingsDraft.length){const empty=document.createElement('div');empty.className='setting-empty';empty.textContent='尚未设置'+(settingsMode==='weekly'?'周计划':'每日任务');list.appendChild(empty);}
+ settingsDraft.forEach((item,i)=>{
+  const row=document.createElement('div');row.className='settings-row';
+  const fields=document.createElement('div');fields.className='settings-fields';
+  const nameLabel=document.createElement('label');const caption=document.createElement('span');caption.className='settings-field-label';caption.textContent='任务名称';const input=document.createElement('input');input.className='settings-input';input.type='text';input.maxLength=24;input.value=item.name;input.placeholder=settingsMode==='weekly'?'例如：练习钢琴':'例如：整理书桌';input.setAttribute('aria-label','第'+(i+1)+'项任务名称');input.addEventListener('input',()=>{item.name=input.value;$('settingsError').hidden=true;});nameLabel.append(caption,input);fields.appendChild(nameLabel);
+  if(settingsMode==='weekly'){
+   const label=document.createElement('label');label.className='settings-target-line';const span=document.createElement('span');span.textContent='每周目标';const times=document.createElement('input');times.className='settings-input settings-target';times.type='number';times.min='1';times.max='99';times.step='1';times.inputMode='numeric';times.value=item.target;times.setAttribute('aria-label','第'+(i+1)+'项每周目标次数');times.addEventListener('input',()=>{item.target=times.value;$('settingsError').hidden=true;});const unit=document.createElement('span');unit.textContent='次';label.append(span,times,unit);fields.appendChild(label);
+  }
+  const remove=document.createElement('button');remove.className='settings-remove';remove.type='button';remove.textContent='删除';remove.setAttribute('aria-label','删除第'+(i+1)+'项任务');remove.onclick=()=>{settingsDraft.splice(i,1);renderSettingsDraft();};
+  row.append(fields,remove);list.appendChild(row);
+ });
+ $('settingsAdd').textContent=settingsMode==='weekly'?'＋ 添加周计划':'＋ 添加每日任务';
+}
+function openSettings(mode){
+ settingsMode=mode;settingsDraft=(mode==='daily'?state.dailyDefs:state.weeklyDefs).map(item=>({...item}));
+ $('settingsTitle').textContent=mode==='weekly'?'自定义每周计划':'自定义每日任务';
+ $('settingsSubtitle').textContent=mode==='weekly'?'自由安排每周计划与目标次数':'设置适合自己的每日小目标';
+ $('settingsNote').textContent='改名保留原记录；想替换不同任务，可删除后再添加。删除不扣除已获得的米粒。';
+ renderSettingsDraft();openPopup('settingsPopup');
+}
+function saveSettings(){
+ const normalized=settingsDraft.map(item=>({...item,name:String(item.name||'').trim()}));
+ const invalid=normalized.findIndex(item=>!item.name||item.name.length>24||(settingsMode==='weekly'&&(!Number.isInteger(Number(item.target))||Number(item.target)<1||Number(item.target)>99)));
+ if(invalid>=0){$('settingsError').textContent='请填写第 '+(invalid+1)+' 项的任务名称'+(settingsMode==='weekly'?'和 1–99 之间的整数次数':'')+'。';$('settingsError').hidden=false;return;}
+ if(settingsMode==='daily')state.dailyDefs=normalized.map(item=>({...item,desc:item.desc||'每日小目标'}));
+ else state.weeklyDefs=normalized.map(item=>({...item,target:Number(item.target)}));
+ closeMiliPopup();save();toast('设置已保存 ✨');
+}
+$('openDailySettings').onclick=()=>openSettings('daily');$('openWeeklySettings').onclick=()=>openSettings('weekly');
+$('settingsAdd').onclick=()=>{settingsDraft.push({id:newPlanId(),name:'',...(settingsMode==='weekly'?{target:2}:{desc:'每日小目标'})});renderSettingsDraft();const inputs=$('settingsList').querySelectorAll('input[type="text"]');if(inputs.length){inputs[inputs.length-1].focus();inputs[inputs.length-1].scrollIntoView({block:'nearest'});}};
+$('settingsSave').onclick=saveSettings;$('settingsCancel').onclick=closeMiliPopup;$('settingsClose').onclick=closeMiliPopup;
+$('openFeedback').onclick=()=>openPopup('feedbackPopup');$('feedbackClose').onclick=closeMiliPopup;$('feedbackDone').onclick=closeMiliPopup;
+['settingsPopup','feedbackPopup'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeMiliPopup();}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&activePopup){e.preventDefault();closeMiliPopup();}else if(e.key==='Tab'&&activePopup){const controls=[...activePopup.querySelectorAll('button:not([disabled]),input:not([disabled])')];if(!controls.length)return;const first=controls[0],last=controls[controls.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
+function drawCalendar(){
+ const grid=$('calGrid');if(!grid)return;$('calMonth').textContent=calMonth.getFullYear()+'年'+(calMonth.getMonth()+1)+'月';grid.innerHTML='';
+ ['日','一','二','三','四','五','六'].forEach(w=>{let e=document.createElement('div');e.className='cal-week';e.textContent=w;grid.appendChild(e)});
+ const first=new Date(calMonth.getFullYear(),calMonth.getMonth(),1),start=new Date(first);start.setDate(1-first.getDay());
+ for(let i=0;i<42;i++){let d=new Date(start);d.setDate(start.getDate()+i);const key=dateKey(d),done=(state.days[key]?.tasks||[]).length||weeklyDayTotal(key)||state.vocabRewards[key];const b=document.createElement('button');b.className='cal-day'+(d.getMonth()!==calMonth.getMonth()?' muted':'')+(key===today?' today':'')+(key===calSelected?' active':'')+(done?' has-work':'');b.textContent=d.getDate();b.setAttribute('aria-label',key+(done?' 已完成任务':''));b.addEventListener('click',()=>chooseDate(key));grid.appendChild(b);}
+ const n=(state.days[calSelected]?.tasks||[]).length;
+ const weekly=weeklyItemsForDate(calSelected,false).filter(x=>x.today>0).map(x=>x.name+' '+x.today+'次');
+ $('calDetail').textContent=calSelected+'：'+(n?'每日任务 '+n+' 项':'暂无每日任务记录')+(weekly.length?'；'+weekly.join('、'):'')+(state.vocabRewards[calSelected]?'；英语学习已完成':'')+'；饮水 '+count(state.water[calSelected])+' 杯。';
+}
 document.getElementById('calPrev').addEventListener('click',()=>{calMonth.setMonth(calMonth.getMonth()-1);drawCalendar()});document.getElementById('calNext').addEventListener('click',()=>{calMonth.setMonth(calMonth.getMonth()+1);drawCalendar()});
-function render(){drawCalendar();document.getElementById('date').textContent=selectedDate===today?'今天':selectedDate;let t=day(selectedDate);renderTaskDefinitions();document.getElementById('editHint').textContent=editableDate(selectedDate)?'可补最近两天的打卡':'仅可查看，补卡范围为最近两天';document.querySelectorAll('.date-chip').forEach(b=>{let k=shiftDate(Number(b.dataset.offset));b.classList.toggle('active',k===selectedDate);b.disabled=false});document.querySelectorAll('.task').forEach(el=>{let done=t.tasks.includes(el.dataset.task);el.classList.toggle('done',done);el.querySelector('.check').textContent=done?'✓':'';el.querySelector('.check').setAttribute('aria-pressed',String(done))});let grains=allGrains(),bowls=Math.floor(grains/10),remain=grains%10;document.getElementById('rice').textContent=remain;document.getElementById('bowls').textContent=availableBowls();document.getElementById('shopBalance').textContent=`可用汤圆：${availableBowls()} 碗`;document.getElementById('riceFill').style.width=(remain*10)+'%';document.getElementById('progressText').textContent=`${remain} / 10 颗米粒`;document.getElementById('bowlTitle').textContent=remain===0?'开始收集下一碗汤圆吧！':`再收集 ${10-remain} 颗米粒就能合成汤圆！`;document.getElementById('bowlDesc').textContent=bowls?`已经合成 ${bowls} 碗汤圆啦，真棒！`:'每一次认真完成任务，都离汤圆更近一步。';let dc=danceThisWeek();document.getElementById('danceCount').textContent=dc;document.getElementById('danceBar').style.width=Math.min(dc/2,1)*100+'%';document.getElementById('danceStatus').textContent=dc>=2?'本周目标完成！🎉':'继续加油';document.getElementById('weekrange').textContent=`${monday.getMonth()+1}/${monday.getDate()} - ${weekEnd.getMonth()+1}/${weekEnd.getDate()}`;let completed=tasks.filter(k=>t.tasks.includes(k));const danceToday=state.dance[selectedDate]||0;document.getElementById('summary').textContent=(completed.length===tasks.length&&tasks.length?`${selectedDate} 的每日任务全部完成！`:completed.length?`${selectedDate} 已完成：${completed.map(k=>names[k]).join('、')}。`:`${selectedDate} 还没有完成日常任务哦。`)+(danceToday?` 舞蹈练习 ${danceToday} 次，额外获得 ${danceToday} 颗米粒。`:'');document.getElementById('shareBtn').classList.toggle('show',tasks.length>0&&completed.length===tasks.length);document.body.dataset.theme=state.theme==='winter'?'winter':state.theme==='spring'?'spring':'default';updateShopButtons()}
+function shareAllowed(k){
+ const done=state.days[k]?.tasks||[];
+ if(tasks.length)return tasks.every(id=>done.includes(id));
+ return done.length>0||weeklyDayTotal(k)>0||count(state.water[k])>0||!!state.vocabRewards[k];
+}
+function render(){
+ drawCalendar();$('date').textContent=selectedDate===today?'今天':selectedDate;
+ const t=day(selectedDate);renderTaskDefinitions();
+ $('editHint').textContent=editableDate(selectedDate)?'可补最近两天的打卡':'仅可查看，补卡范围为最近两天';
+ document.querySelectorAll('.date-chip').forEach(b=>{b.classList.toggle('active',shiftDate(Number(b.dataset.offset))===selectedDate);b.disabled=false;});
+ document.querySelectorAll('.task').forEach(el=>{let done=t.tasks.includes(el.dataset.task);el.classList.toggle('done',done);const btn=el.querySelector('.check');btn.textContent=done?'✓':'';btn.setAttribute('aria-pressed',String(done));btn.disabled=!editableDate(selectedDate);});
+ let grains=allGrains(),bowls=Math.floor(grains/10),remain=grains%10;
+ $('rice').textContent=remain;$('bowls').textContent=availableBowls();$('shopBalance').textContent='可用汤圆：'+availableBowls()+' 碗';$('riceFill').style.width=remain*10+'%';$('progressText').textContent=remain+' / 10 颗米粒';$('bowlTitle').textContent=remain===0?'开始收集下一碗汤圆吧！':'再收集 '+(10-remain)+' 颗米粒就能合成汤圆！';$('bowlDesc').textContent=bowls?'已经合成 '+bowls+' 碗汤圆啦，真棒！':'每一次认真完成任务，都离汤圆更近一步。';
+ renderWeeklyPlans();
+ const completed=tasks.filter(k=>t.tasks.includes(k));const oldCompleted=t.tasks.filter(id=>!tasks.includes(id));
+ const weekly=weeklyItemsForDate(selectedDate,false).filter(x=>x.today>0);
+ let summary=completed.length===tasks.length&&tasks.length?selectedDate+' 的每日任务全部完成！':completed.length?selectedDate+' 已完成：'+completed.map(k=>names[k]).join('、')+'。':selectedDate+' 暂无每日任务完成记录。';
+ if(oldCompleted.length)summary+=' 历史任务：'+oldCompleted.map(id=>state.dailyNames[id]||'已删除任务').join('、')+'。';
+ if(weekly.length)summary+=' 每周任务：'+weekly.map(x=>x.name+' '+x.today+'次').join('、')+'。';
+ if(state.vocabRewards[selectedDate])summary+=' 英语学习已完成。';
+ summary+=' 饮水 '+count(state.water[selectedDate])+' 杯。';
+ $('summary').textContent=summary;$('shareBtn').classList.toggle('show',shareAllowed(selectedDate));
+ document.body.dataset.theme=state.theme==='winter'?'winter':state.theme==='spring'?'spring':'default';updateShopButtons();
+}
 function updateShopButtons(){[['winter','winterBtn'],['spring','springBtn']].forEach(([skin,id])=>{const b=document.getElementById(id);if(!b)return;const owned=state.ownedSkins.includes(skin);b.textContent=owned?(state.theme===skin?'✓ 正在使用':'免费使用'):'3 碗汤圆兑换';b.disabled=owned&&state.theme===skin})}function redeemSkin(skin){if(state.ownedSkins.includes(skin)){state.theme=skin;save();toast('皮肤切换成功！');playTone('check');return}if(availableBowls()<3){toast('还差一些汤圆哦，攒够3碗就能兑换啦！');return}state.spentBowls=(Number(state.spentBowls)||0)+3;state.ownedSkins.push(skin);state.theme=skin;save();toast('兑换成功！新皮肤永久加入收藏 🎉');playTone('complete')}document.getElementById('winterBtn').addEventListener('click',()=>redeemSkin('winter'));document.getElementById('springBtn').addEventListener('click',()=>redeemSkin('spring'));document.getElementById('mergeClose').addEventListener('click',()=>document.getElementById('mergeOverlay').classList.remove('show'));function showMergeAnimation(){const el=document.getElementById('mergeOverlay');el.classList.add('show');playTone('bowl')}
 function toast(s){let el=document.getElementById('toast');el.textContent=s;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)}
 let audioCtx=null;function playTone(kind='check'){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;audioCtx=audioCtx||new C();if(audioCtx.state==='suspended')audioCtx.resume();const now=audioCtx.currentTime;const notes=kind==='complete'?[523.25,659.25,783.99,1046.5]:kind==='bowl'?[659.25,783.99,987.77]:[740,880];notes.forEach((f,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,now+i*.11);g.gain.exponentialRampToValueAtTime(.12,now+i*.11+.025);g.gain.exponentialRampToValueAtTime(.0001,now+i*.11+.19);o.connect(g);g.connect(audioCtx.destination);o.start(now+i*.11);o.stop(now+i*.11+.21)})}catch(e){}}
 function celebrate(){const el=document.getElementById('celebrate');el.classList.add('show');playTone('complete')}document.getElementById('celebrateClose').addEventListener('click',()=>document.getElementById('celebrate').classList.remove('show'));document.getElementById('celebrate').addEventListener('click',e=>{if(e.target.id==='celebrate')e.currentTarget.classList.remove('show')});
 document.getElementById('tasks').addEventListener('click',e=>{const btn=e.target.closest('.check');if(!btn)return;let key=btn.closest('.task').dataset.task;if(!editableDate(selectedDate)){toast('只能补今天、昨天或前天的打卡哦');return}let a=day(selectedDate).tasks;let i=a.indexOf(key);if(i<0){let before=Math.floor(allGrains()/10);a.push(key);let after=Math.floor(allGrains()/10);if(after>before){toast('太棒啦！合成一碗汤圆！🍡');showMergeAnimation()}else{toast('做得好！获得 1 颗米粒 🌾');playTone('check')}save();if(tasks.length&&tasks.every(k=>day(selectedDate).tasks.includes(k)))celebrate()}else{a.splice(i,1);toast('已取消今日打卡');save()}});
-document.getElementById('danceAdd').addEventListener('click',()=>{const before=Math.floor(allGrains()/10);if(!editableDate(selectedDate)){toast('只能补今天、昨天或前天的记录哦');return}state.dance[selectedDate]=(state.dance[selectedDate]||0)+1;const after=Math.floor(allGrains()/10);save();if(after>before){document.querySelector('.bowl-icon').classList.add('animate');toast('舞蹈练习奖励！合成一碗汤圆！🍡');showMergeAnimation()}else{toast('舞蹈练习已记录，获得 1 颗米粒！💃🌾');playTone('check')}});document.getElementById('danceUndo').addEventListener('click',()=>{if(!editableDate(selectedDate)){toast('只能修改最近两天的记录哦');return}if(state.dance[selectedDate]>0){state.dance[selectedDate]--;if(!state.dance[selectedDate])delete state.dance[selectedDate];save();toast('已撤销一次练习，并扣回 1 颗米粒');playTone('check')}else toast('今天还没有舞蹈记录哦')});document.querySelectorAll('.date-chip').forEach(b=>b.addEventListener('click',()=>chooseDate(shiftDate(Number(b.dataset.offset)))));
-function makeShareImage(){const items=state.dailyDefs.map(d=>({name:d.name,done:(state.days[selectedDate]?.tasks||[]).includes(d.id)}));const weekly=state.weeklyDefs.map(d=>({name:'🗓️ '+d.name+'（本周 '+(((state.weeklyDone[weekKey]||{})[d.id])||0)+' 次）',done:(((state.weeklyDone[weekKey]||{})[d.id])||0)>0}));const rows=[...items,...weekly];const water=Number(state.water?.[selectedDate]||0);const height=Math.max(1350,820+rows.length*100);const c=document.createElement('canvas');c.width=1080;c.height=height;const x=c.getContext('2d');const grad=x.createLinearGradient(0,0,1080,height);grad.addColorStop(0,'#fff0d9');grad.addColorStop(1,'#f6c99e');x.fillStyle=grad;x.fillRect(0,0,c.width,c.height);x.fillStyle='#fffaf2';x.beginPath();x.roundRect(58,58,964,height-116,58);x.fill();x.textAlign='center';x.fillStyle='#9c6337';x.font='bold 58px sans-serif';x.fillText('🌾 米粒的日常',540,155);x.fillStyle='#493b31';x.font='bold 54px sans-serif';x.fillText('今天的努力值得表扬！',540,245);x.font='125px sans-serif';x.fillText('🍡',540,395);x.fillStyle='#9c6337';x.font='bold 42px sans-serif';x.fillText(selectedDate+' · 今日打卡',540,485);let y=555;rows.forEach(r=>{x.fillStyle='#fff1df';x.beginPath();x.roundRect(130,y,820,76,22);x.fill();x.textAlign='left';x.fillStyle='#493b31';x.font='bold 31px sans-serif';x.fillText(r.name,165,y+49);x.textAlign='right';x.fillStyle=r.done?'#39845b':'#a58c78';x.fillText(r.done?'✓ 已完成':'○ 未完成',915,y+49);y+=92});x.textAlign='center';x.fillStyle='#328bc1';x.font='bold 40px sans-serif';x.fillText('💧 今日饮水：'+water+' / 3 杯',540,y+25);x.fillStyle='#9c6337';x.font='bold 38px sans-serif';x.fillText('🌾 累计获得 '+allGrains()+' 颗米粒',540,y+100);x.fillStyle='#b38b68';x.font='28px sans-serif';x.fillText('每天进步一点点，收获满满小幸福 ✨',540,y+165);return c.toDataURL('image/png').split(',')[1]}
-document.getElementById('shareBtn').addEventListener('click',()=>{if(!tasks.length||!tasks.every(k=>(state.days[selectedDate]?.tasks||[]).includes(k))){toast('完成全部每日任务后就可以分享啦');return}const data=makeShareImage();if(window.AndroidShare&&AndroidShare.shareImage){AndroidShare.shareImage(data)}else{const a=document.createElement('a');a.href='data:image/png;base64,'+data;a.download='米粒的日常_'+selectedDate+'.png';a.click();toast('打卡图片已生成')}});
+document.querySelectorAll('.date-chip').forEach(b=>b.addEventListener('click',()=>chooseDate(shiftDate(Number(b.dataset.offset)))));
+function shareRows(k){
+ const done=state.days[k]?.tasks||[],rows=state.dailyDefs.map(d=>({label:d.name,status:done.includes(d.id)?'✓ 已完成':'○ 未完成',done:done.includes(d.id)}));
+ done.filter(id=>!state.dailyDefs.some(d=>d.id===id)).forEach(id=>rows.push({label:state.dailyNames[id]||'历史任务',status:'✓ 已完成',done:true}));
+ weeklyItemsForDate(k).forEach(w=>rows.push({label:'周计划 · '+w.name,status:(w.week>=w.target?'✓ ':'')+'当日 '+w.today+' 次 / 本周 '+w.week+' / '+w.target,done:w.week>=w.target}));
+ rows.push({label:'📚 英语学习',status:state.vocabRewards[k]?'✓ 已完成':'○ 未完成',done:!!state.vocabRewards[k]});
+ return rows;
+}
+function makeShareImage(){
+ const rows=shareRows(selectedDate),water=count(state.water[selectedDate]),height=Math.max(1230,780+rows.length*91);
+ const c=document.createElement('canvas');c.width=1080;c.height=height;const x=c.getContext('2d');const grad=x.createLinearGradient(0,0,1080,height);grad.addColorStop(0,'#fff0d9');grad.addColorStop(1,'#f6c99e');x.fillStyle=grad;x.fillRect(0,0,c.width,c.height);x.fillStyle='#fffaf2';x.beginPath();x.roundRect(58,58,964,height-116,58);x.fill();x.textAlign='center';x.fillStyle='#9c6337';x.font='bold 58px sans-serif';x.fillText('🌾 米粒的日常',540,155);x.fillStyle='#493b31';x.font='bold 52px sans-serif';x.fillText('今天的努力值得表扬！',540,245);x.font='110px sans-serif';x.fillText('🍡',540,383);x.fillStyle='#9c6337';x.font='bold 40px sans-serif';x.fillText(selectedDate+' · 打卡记录',540,470);let y=530;
+ rows.forEach(r=>{x.fillStyle='#fff1df';x.beginPath();x.roundRect(108,y,864,76,22);x.fill();x.textAlign='left';x.fillStyle='#493b31';x.font='bold 30px sans-serif';x.fillText(r.label,140,y+46,455);x.textAlign='right';x.fillStyle=r.done?'#39845b':'#a58c78';x.font='bold 28px sans-serif';x.fillText(r.status,940,y+46,333);y+=88;});
+ x.textAlign='center';x.fillStyle='#328bc1';x.font='bold 40px sans-serif';x.fillText('💧 当日饮水：'+water+' / 3 杯',540,y+25);x.fillStyle='#9c6337';x.font='bold 37px sans-serif';x.fillText('🌾 累计获得 '+allGrains()+' 颗米粒',540,y+100);x.fillStyle='#b38b68';x.font='28px sans-serif';x.fillText('每天进步一点点，收获满满小幸福 ✨',540,y+165);return c.toDataURL('image/png').split(',')[1];
+}
+document.getElementById('shareBtn').addEventListener('click',()=>{if(!shareAllowed(selectedDate)){toast('完成全部每日任务后就可以分享啦');return}const data=makeShareImage();if(window.AndroidShare&&AndroidShare.shareImage){AndroidShare.shareImage(data)}else{const a=document.createElement('a');a.href='data:image/png;base64,'+data;a.download='米粒的日常_'+selectedDate+'.png';a.click();toast('打卡图片已生成')}});
 render();
 
 // 六册教材词库。按教材单元整理；每天学习5个词，完成后奖励1颗米粒。
@@ -201,7 +416,7 @@ function renderWater(){
  const n=waterCountFor(today);
  const count=document.getElementById('waterCount');if(!count)return;
  count.textContent=`${n} / 3 杯`;document.getElementById('waterValue').textContent=`${n} 杯`;
- document.querySelectorAll('.water-cup').forEach(b=>b.classList.toggle('filled',Number(b.dataset.cup)<=n));
+ document.querySelectorAll('.water-cup').forEach(b=>{const filled=Number(b.dataset.cup)<=n;b.classList.toggle('filled',filled);b.setAttribute('aria-pressed',String(filled));b.setAttribute('aria-label','记录 '+b.dataset.cup+' 杯水');});
  document.getElementById('waterMinus').disabled=n<=0;document.getElementById('waterPlus').disabled=n>=3;
  const y=waterMonth.getFullYear(),m=waterMonth.getMonth(),keyPrefix=`${y}-${pad(m+1)}-`;
  document.getElementById('waterMonthTitle').textContent=`${y}年${m+1}月喝水汇总`;
@@ -218,12 +433,12 @@ function renderWater(){
 }
 function waterCountForFrom(v){return Math.max(0,Math.min(3,Number(v)||0))}
 function setWater(n){
- n=Math.max(0,Math.min(3,Number(n)||0));if(n===0)delete state.water[today];else state.water[today]=n;localStorage.setItem(KEY,JSON.stringify(state));renderWater();
+ n=Math.max(0,Math.min(3,Number(n)||0));if(n===0)delete state.water[today];else state.water[today]=n;localStorage.setItem(KEY,JSON.stringify(state));renderWater();render();
 }
 function changeWater(delta){
  const n=Math.max(0,Math.min(3,waterCountFor(today)+delta));
  if(n===0)delete state.water[today];else state.water[today]=n;
- localStorage.setItem(KEY,JSON.stringify(state));renderWater();
+ localStorage.setItem(KEY,JSON.stringify(state));renderWater();render();
 }
 document.getElementById('waterMinus').addEventListener('click',()=>changeWater(-1));
 document.getElementById('waterPlus').addEventListener('click',()=>changeWater(1));

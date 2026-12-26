@@ -62,6 +62,12 @@ public class MainActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
+        if (web == null) { super.onBackPressed(); return; }
+        web.evaluateJavascript("typeof window.closeMiliPopup === 'function' && window.closeMiliPopup()", value -> {
+            if (!"true".equals(value)) defaultBack();
+        });
+    }
+    private void defaultBack() {
         if (web != null && web.canGoBack()) web.goBack(); else super.onBackPressed();
     }
     @Override protected void onDestroy() {
